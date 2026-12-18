@@ -1,1 +1,5562 @@
-{"versao":"2026-12-17","data":"2026-12-17","times":{"MF":{"coach":"Lobarios Junior","formation":"433","players":[{"num":1,"name":"Alejandro Torres","pos":"GOL","ovr":79},{"num":12,"name":"Stefan Müller","pos":"GOL","ovr":79},{"num":22,"name":"Daniel Kovács","pos":"GOL","ovr":80},{"num":2,"name":"Marco De Luca","pos":"LD","ovr":84},{"num":6,"name":"Tomas Rivera","pos":"LE","ovr":80},{"num":3,"name":"Victor Ivanov","pos":"ZAG","ovr":86},{"num":4,"name":"Samuel Becker","pos":"ZAG","ovr":86},{"num":14,"name":"André Santos","pos":"ZAG","ovr":78},{"num":16,"name":"Luis Cabrera","pos":"LD","ovr":82},{"num":5,"name":"Bruno Falcão","pos":"VOL","ovr":81},{"num":8,"name":"Martin Schneider","pos":"MC","ovr":81},{"num":18,"name":"Pablo Rojas","pos":"MEI","ovr":88},{"num":10,"name":"Fernando Salgado","pos":"MEI","ovr":86},{"num":15,"name":"Kevin Brooks","pos":"MC","ovr":83},{"num":20,"name":"Yassine Benali","pos":"MEI","ovr":85},{"num":9,"name":"Rodrigo Peña","pos":"CA","ovr":78},{"num":11,"name":"Lucas Moreno","pos":"PD","ovr":86},{"num":7,"name":"Ethan Parker","pos":"PE","ovr":81},{"num":17,"name":"Omar Khalil","pos":"SA","ovr":80},{"num":19,"name":"Thiago Nunes","pos":"ATA","ovr":79},{"num":21,"name":"Miguel Álvarez","pos":"ATA","ovr":80}]},"SS":{"coach":"Manuel Messias","formation":"442","players":[{"num":1,"name":"Henrique","pos":"GOL","ovr":76},{"num":34,"name":"Kenji Nakamura","pos":"GOL","ovr":73},{"num":12,"name":"Lucas Fernández","pos":"GOL","ovr":75},{"num":3,"name":"Matteo Bianchi","pos":"ZAG","ovr":76},{"num":4,"name":"Hiroshi Tanaka","pos":"ZAG","ovr":76},{"num":45,"name":"Joshua Kendrick","pos":"ZAG","ovr":79},{"num":67,"name":"Ryan Levinsky","pos":"ZAG","ovr":76},{"num":2,"name":"Juan Pablo Ríos","pos":"LD","ovr":75},{"num":6,"name":"Lucas Almeida","pos":"LE","ovr":72},{"num":96,"name":"Luan Santos","pos":"LD","ovr":73},{"num":8,"name":"Andrés Villalba","pos":"VOL","ovr":78},{"num":18,"name":"Liam O’Connor","pos":"VOL","ovr":73},{"num":14,"name":"Mateo Suárez","pos":"VOL","ovr":75},{"num":77,"name":"Leonardo Pax","pos":"MEI","ovr":75},{"num":10,"name":"Pedro Henrique","pos":"MEI","ovr":74},{"num":7,"name":"Álvaro Gómez","pos":"MEI","ovr":75},{"num":20,"name":"Yuto Sakamoto","pos":"MEI","ovr":72},{"num":11,"name":"Matteo Ricci","pos":"CA","ovr":75},{"num":17,"name":"Sebastián Cruz","pos":"ATA","ovr":78},{"num":19,"name":"Noah Van Dijk","pos":"ATA","ovr":79},{"num":23,"name":"Miguel Ángel Torres","pos":"ATA","ovr":72},{"num":99,"name":"Pedro H. B.","pos":"ATA","ovr":73},{"num":98,"name":"Elias Kron","pos":"ATA","ovr":73}]},"OL":{"coach":"Lionel Diaz","formation":"352","players":[{"num":1,"name":"Victor Hale","pos":"GOL","ovr":87},{"num":12,"name":"Enzo Markov","pos":"GOL","ovr":82},{"num":22,"name":"Rafael Kross","pos":"GOL","ovr":84},{"num":2,"name":"Valentin Rousseau","pos":"ZAG","ovr":83},{"num":3,"name":"Lucas Ferraz","pos":"ZAG","ovr":84},{"num":4,"name":"Bruno Steiner","pos":"ZAG","ovr":83},{"num":13,"name":"Ícaro Lopes","pos":"ZAG","ovr":88},{"num":14,"name":"Matteo Russo","pos":"ZAG","ovr":86},{"num":24,"name":"João Vektor","pos":"ZAG","ovr":81},{"num":5,"name":"Renan Wolfe","pos":"LD","ovr":81},{"num":6,"name":"Caio Brandt","pos":"LE","ovr":88},{"num":16,"name":"Thiago Nilsen","pos":"LD","ovr":81},{"num":21,"name":"Renzo Vitale","pos":"LE","ovr":81},{"num":8,"name":"Hugo Valente","pos":"VOL","ovr":82},{"num":15,"name":"Allan Kovac","pos":"VOL","ovr":88},{"num":25,"name":"Marcos Zenith","pos":"VOL","ovr":87},{"num":7,"name":"André Solaris","pos":"MC","ovr":88},{"num":10,"name":"Christian Danny","pos":"MEI","ovr":90},{"num":17,"name":"Felipe Orion","pos":"MC","ovr":81},{"num":18,"name":"Henrique Pacheco","pos":"MEI","ovr":88},{"num":26,"name":"Igor Petrov","pos":"MC","ovr":85},{"num":11,"name":"Ryan Black","pos":"PD","ovr":88},{"num":19,"name":"Vinícius Storm","pos":"PE","ovr":87},{"num":20,"name":"Adrien Wayne","pos":"PD","ovr":86},{"num":27,"name":"Matheus Lynx","pos":"PE","ovr":87},{"num":9,"name":"Gabriel Santos","pos":"CA","ovr":86},{"num":23,"name":"Miguel Razor","pos":"ATA","ovr":87},{"num":28,"name":"Trevor Adams","pos":"SA","ovr":90},{"num":30,"name":"Theo Falcon","pos":"ATA","ovr":86}]},"AT":{"coach":"John Fernandez","formation":"433","players":[{"num":1,"name":"Oliver Grant","pos":"GOL","ovr":84},{"num":12,"name":"Mason Ridley","pos":"GOL","ovr":84},{"num":23,"name":"Eduardo Fawcett","pos":"GOL","ovr":80},{"num":2,"name":"Thomas Calder","pos":"ZAG","ovr":84},{"num":4,"name":"Wesley Norton","pos":"ZAG","ovr":83},{"num":5,"name":"Patrick O’Neill","pos":"ZAG","ovr":79},{"num":14,"name":"Logan Pierce","pos":"ZAG","ovr":85},{"num":15,"name":"Arthur Bellmont","pos":"ZAG","ovr":86},{"num":25,"name":"Kevin Stratford","pos":"ZAG","ovr":85},{"num":26,"name":"Alexander Petrov","pos":"ZAG","ovr":82},{"num":22,"name":"Ethan Moore","pos":"LD","ovr":85},{"num":3,"name":"Lucas Whitman","pos":"LE","ovr":79},{"num":17,"name":"Daniel Brooks","pos":"LD","ovr":82},{"num":18,"name":"Samuel Kensington","pos":"LE","ovr":80},{"num":6,"name":"Henry Wallace","pos":"VOL","ovr":86},{"num":16,"name":"Rafael Dunham","pos":"VOL","ovr":80},{"num":28,"name":"Victor Holloway","pos":"VOL","ovr":83},{"num":8,"name":"Noah Chambers","pos":"MC","ovr":87},{"num":10,"name":"Julian Crowley","pos":"MEI","ovr":84},{"num":20,"name":"Marco Sullivan","pos":"MC","ovr":80},{"num":21,"name":"Benjamin Hart","pos":"MC","ovr":86},{"num":27,"name":"Felipe Redford","pos":"MC","ovr":82},{"num":7,"name":"Callum Wright","pos":"PD","ovr":79},{"num":11,"name":"Diego Ashford","pos":"PE","ovr":83},{"num":19,"name":"Ryan Cole","pos":"PD","ovr":86},{"num":24,"name":"Matheus Lockwood","pos":"PE","ovr":84},{"num":9,"name":"Leo Cunningham","pos":"CA","ovr":82},{"num":13,"name":"Anthony Blake","pos":"ATA","ovr":80},{"num":29,"name":"Victor Rowen","pos":"SA","ovr":83},{"num":30,"name":"Nikos Papadopoulos","pos":"CA","ovr":88}]},"SN":{"coach":"Orlando Hooder","formation":"433","players":[{"num":1,"name":"Lucas Pereira","pos":"GOL","ovr":78},{"num":12,"name":"Rafael Nogueira","pos":"GOL","ovr":81},{"num":88,"name":"Thomas Muller","pos":"LD","ovr":79},{"num":2,"name":"Igor Santos","pos":"LD","ovr":77},{"num":6,"name":"Matheus Rocha","pos":"LE","ovr":79},{"num":3,"name":"Diego Ribeiro","pos":"ZAG","ovr":80},{"num":4,"name":"Victor Teixeira","pos":"ZAG","ovr":78},{"num":14,"name":"Caio Fernandes","pos":"ZAG","ovr":78},{"num":13,"name":"Victor Almeida","pos":"ZAG","ovr":82},{"num":16,"name":"Ethan Williams","pos":"LE","ovr":84},{"num":5,"name":"Arthur Lima","pos":"VOL","ovr":79},{"num":8,"name":"Felipe Martins","pos":"MC","ovr":80},{"num":18,"name":"Gabriel Azevedo","pos":"MEI","ovr":84},{"num":10,"name":"Miguel Coral","pos":"MEI","ovr":77},{"num":15,"name":"Leonardo Barros","pos":"MC","ovr":76},{"num":20,"name":"Nicolas Freitas","pos":"MEI","ovr":79},{"num":9,"name":"Ramesh Naidu","pos":"CA","ovr":82},{"num":11,"name":"João Victor","pos":"PD","ovr":80},{"num":7,"name":"Thiago Moreira","pos":"PE","ovr":80},{"num":17,"name":"Kevin Oliveira","pos":"SA","ovr":84},{"num":21,"name":"Samuel Batista","pos":"ATA","ovr":81}]},"ST":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Marco Bianchi","pos":"GOL","ovr":80},{"num":12,"name":"Luis Hernández","pos":"GOL","ovr":78},{"num":22,"name":"Pavel Novak","pos":"GOL","ovr":80},{"num":6,"name":"Pierre Laurent","pos":"LE","ovr":76},{"num":3,"name":"Tomasz Kowalski","pos":"ZAG","ovr":79},{"num":4,"name":"Erik Svensson","pos":"ZAG","ovr":81},{"num":14,"name":"Milan Petrović","pos":"ZAG","ovr":84},{"num":16,"name":"Juan Ramírez","pos":"LE","ovr":80},{"num":5,"name":"Luka Marković","pos":"VOL","ovr":76},{"num":8,"name":"Oliver Thompson","pos":"MC","ovr":84},{"num":18,"name":"Andrés Castillo","pos":"MEI","ovr":77},{"num":10,"name":"Newpe Colson","pos":"MEI","ovr":82},{"num":20,"name":"Youssef El Amrani","pos":"MC","ovr":83},{"num":9,"name":"Pirok Gang","pos":"CA","ovr":88},{"num":11,"name":"Carlos Mendoza","pos":"PD","ovr":80},{"num":7,"name":"Jaden Walker","pos":"PE","ovr":77},{"num":17,"name":"Ahmed Hassan","pos":"SA","ovr":79},{"num":19,"name":"Kenji Tanaka","pos":"ATA","ovr":76},{"num":21,"name":"Diego Suárez","pos":"ATA","ovr":83}]},"PS":{"coach":"Mendoça Francesco","formation":"433","players":[{"num":1,"name":"Lorenzo Bianchi","pos":"GOL","ovr":82},{"num":2,"name":"Thiago Rossi","pos":"LD","ovr":81},{"num":3,"name":"Diego Morales","pos":"ZAG","ovr":80},{"num":4,"name":"Lucas Alarcón","pos":"ZAG","ovr":76},{"num":6,"name":"Nicolás Vega","pos":"LE","ovr":81},{"num":5,"name":"Rafael Souza","pos":"VOL","ovr":77},{"num":8,"name":"Andrés Fuentes","pos":"MC","ovr":83},{"num":10,"name":"Damián Valverde","pos":"MEI","ovr":81},{"num":7,"name":"Thiago Montiel","pos":"PD","ovr":74},{"num":99,"name":"Rafe Gomes","pos":"CA","ovr":83},{"num":11,"name":"Mateo Silva","pos":"PE","ovr":82}]},"PA":{"coach":"Osvaldo Nunes","formation":"433","players":[{"num":1,"name":"Antoine Mercier","pos":"GOL","ovr":88},{"num":12,"name":"Louis Charrier","pos":"GOL","ovr":81},{"num":22,"name":"Romain Lefort","pos":"GOL","ovr":85},{"num":2,"name":"Victor Hamon","pos":"LD","ovr":83},{"num":6,"name":"Théo Pasquier","pos":"LE","ovr":78},{"num":3,"name":"Florian Pichon","pos":"ZAG","ovr":80},{"num":4,"name":"Maxime Collet","pos":"ZAG","ovr":78},{"num":14,"name":"Bastien Roy","pos":"ZAG","ovr":85},{"num":16,"name":"Olivier Tessier","pos":"LD","ovr":81},{"num":5,"name":"Adrien Giraud","pos":"VOL","ovr":81},{"num":8,"name":"Simon Pelletier","pos":"MC","ovr":85},{"num":18,"name":"Lucas Perron","pos":"MEI","ovr":80},{"num":10,"name":"Nicolas Vasseur","pos":"MEI","ovr":86},{"num":15,"name":"Quentin Chevallier","pos":"MC","ovr":85},{"num":20,"name":"Julien Renaud","pos":"MEI","ovr":79},{"num":9,"name":"Mathieu Fournel","pos":"CA","ovr":86},{"num":27,"name":"Thiago Frost","pos":"PE","ovr":89},{"num":11,"name":"Hugo Lemaître","pos":"PD","ovr":83},{"num":7,"name":"Thomas Guillon","pos":"PE","ovr":82},{"num":17,"name":"Clément Barbier","pos":"SA","ovr":84},{"num":19,"name":"Arnaud Lacroix","pos":"ATA","ovr":79},{"num":75,"name":"Daniel Cross","pos":"ATA","ovr":83}]},"TH":{"coach":"Alex Monne","formation":"433","players":[{"num":1,"name":"Lucas Bernard","pos":"GOL","ovr":84},{"num":12,"name":"Mathieu Dupont","pos":"GOL","ovr":82},{"num":22,"name":"Julien Morel","pos":"GOL","ovr":77},{"num":2,"name":"Antoine Lefèvre","pos":"LD","ovr":74},{"num":6,"name":"Théo Dubois","pos":"LE","ovr":75},{"num":3,"name":"Pierre Martin","pos":"ZAG","ovr":77},{"num":4,"name":"Nicolas Girard","pos":"ZAG","ovr":74},{"num":14,"name":"Maxime Laurent","pos":"ZAG","ovr":77},{"num":16,"name":"Louis Garnier","pos":"LD","ovr":77},{"num":5,"name":"Adrien Petit","pos":"VOL","ovr":75},{"num":8,"name":"Hugo Fontaine","pos":"MC","ovr":74},{"num":18,"name":"Bastien Roux","pos":"MEI","ovr":75},{"num":10,"name":"Clément Chevalier","pos":"MEI","ovr":81},{"num":15,"name":"Romain Pelletier","pos":"MC","ovr":82},{"num":20,"name":"Thomas Marchand","pos":"MEI","ovr":82},{"num":9,"name":"Mathieu Laurent","pos":"CA","ovr":80},{"num":11,"name":"Enzo Fournier","pos":"PD","ovr":82},{"num":7,"name":"Lucas Perrin","pos":"PE","ovr":78},{"num":17,"name":"Sébastien Moreau","pos":"SA","ovr":78},{"num":19,"name":"Arthur Renault","pos":"ATA","ovr":76},{"num":21,"name":"Kylian Robert","pos":"ATA","ovr":75}]},"RS":{"coach":"Michael Anderson","formation":"433","players":[{"num":30,"name":"Juan Hud","pos":"GOL","ovr":81},{"num":1,"name":"Ethan Walker","pos":"GOL","ovr":80},{"num":12,"name":"Mason Carter","pos":"GOL","ovr":83},{"num":2,"name":"Tyler Johnson","pos":"LD","ovr":84},{"num":3,"name":"Brandon Cooper","pos":"ZAG","ovr":86},{"num":22,"name":"Junior Silas","pos":"ZAG","ovr":84},{"num":6,"name":"Ryan Foster","pos":"LE","ovr":88},{"num":4,"name":"Gabriel Nascimento","pos":"ZAG","ovr":81},{"num":13,"name":"Dylan Parker","pos":"ZAG","ovr":83},{"num":15,"name":"Austin Reed","pos":"LD","ovr":86},{"num":18,"name":"Caleb Morris","pos":"LE","ovr":85},{"num":5,"name":"Jackson Hayes","pos":"VOL","ovr":79},{"num":8,"name":"Owen Murphy","pos":"MC","ovr":83},{"num":10,"name":"Noah Bennett","pos":"MEI","ovr":81},{"num":14,"name":"Cameron Price","pos":"VOL","ovr":85},{"num":16,"name":"Wyatt Collins","pos":"MC","ovr":88},{"num":21,"name":"Gavin Russell","pos":"MEI","ovr":84},{"num":7,"name":"Chase Turner","pos":"PD","ovr":87},{"num":9,"name":"Aiden Sullivan","pos":"CA","ovr":82},{"num":11,"name":"Luke Harrison","pos":"PE","ovr":83},{"num":17,"name":"Colton Richardson","pos":"ATA","ovr":81},{"num":19,"name":"Blake Griffin","pos":"PD","ovr":80},{"num":23,"name":"Diego Duro","pos":"ATA","ovr":79}]},"GA":{"coach":"Tiaguinho","formation":"442","players":[{"num":1,"name":"Enzo Gabriel","pos":"GOL","ovr":78},{"num":39,"name":"Nicolas","pos":"GOL","ovr":78},{"num":98,"name":"Mateo Rossi","pos":"GOL","ovr":74},{"num":5,"name":"Santiago","pos":"ZAG","ovr":73},{"num":7,"name":"Lucas","pos":"ZAG","ovr":76},{"num":8,"name":"Guilherme","pos":"LD","ovr":75},{"num":9,"name":"Tomás Benítez","pos":"LE","ovr":72},{"num":10,"name":"Leo Martins","pos":"LD","ovr":74},{"num":11,"name":"Caio","pos":"LE","ovr":79},{"num":12,"name":"Matheus","pos":"VOL","ovr":76},{"num":13,"name":"Felipe","pos":"VOL","ovr":74},{"num":14,"name":"Bernardo","pos":"MC","ovr":76},{"num":15,"name":"Oliver","pos":"MC","ovr":77},{"num":16,"name":"Rafael","pos":"MC","ovr":78},{"num":17,"name":"Vinícius","pos":"MEI","ovr":72},{"num":18,"name":"Thiago","pos":"MEI","ovr":72},{"num":19,"name":"Pedrinho","pos":"PE","ovr":73},{"num":20,"name":"Gabriel","pos":"PD","ovr":77},{"num":21,"name":"Diego","pos":"PE","ovr":74},{"num":22,"name":"Samuel","pos":"PD","ovr":79},{"num":23,"name":"Bruno","pos":"SA","ovr":72},{"num":24,"name":"Noah Smith","pos":"SA","ovr":80},{"num":27,"name":"Arthur Volkan","pos":"CA","ovr":72},{"num":25,"name":"Alif","pos":"CA","ovr":75},{"num":26,"name":"Lorenzo","pos":"CA","ovr":78}]},"KO":{"coach":"Lorenzo Bianchi","formation":"442","players":[{"num":1,"name":"Adrian Volkov","pos":"GOL","ovr":80},{"num":12,"name":"Mateo Salazar","pos":"GOL","ovr":76},{"num":22,"name":"Liam Carter","pos":"GOL","ovr":81},{"num":3,"name":"Nikolai Petrov","pos":"ZAG","ovr":78},{"num":4,"name":"Dante Moretti","pos":"ZAG","ovr":79},{"num":14,"name":"Leon Hartmann","pos":"ZAG","ovr":74},{"num":2,"name":"Rafael Costa","pos":"LD","ovr":80},{"num":13,"name":"Milan Kovács","pos":"ZAG","ovr":76},{"num":5,"name":"Aleksander Ivanov","pos":"VOL","ovr":75},{"num":8,"name":"Thiago Mendes","pos":"MC","ovr":73},{"num":18,"name":"Luka Marinović","pos":"MEI","ovr":75},{"num":20,"name":"Daniel Ferreira","pos":"MC","ovr":73},{"num":10,"name":"Marco Bellini","pos":"MEI","ovr":76},{"num":15,"name":"Santiago Reyes","pos":"VOL","ovr":75},{"num":17,"name":"Artem Sokolov","pos":"MEI","ovr":73},{"num":7,"name":"Diego Vargas","pos":"PD","ovr":76},{"num":11,"name":"Alexander King","pos":"PE","ovr":75},{"num":9,"name":"Álvaro Moreno","pos":"CA","ovr":78},{"num":19,"name":"Victor Laurent","pos":"PD","ovr":74},{"num":23,"name":"Erik Johansson","pos":"CA","ovr":79},{"num":24,"name":"Nico Romano","pos":"SA","ovr":77}]},"LU":{"coach":"Soranat Kittiwong","formation":"433","players":[{"num":1,"name":"Thanakrit Soran","pos":"GOL","ovr":69},{"num":12,"name":"Kraisorn Vichai","pos":"GOL","ovr":68},{"num":23,"name":"Nopphadon Rattan","pos":"GOL","ovr":65},{"num":2,"name":"Phakorn Sutham","pos":"LD","ovr":65},{"num":3,"name":"Kittisak Varon","pos":"ZAG","ovr":68},{"num":4,"name":"Thirawat Chanon","pos":"ZAG","ovr":69},{"num":5,"name":"Saran Kietchai","pos":"ZAG","ovr":68},{"num":13,"name":"Narin Thawit","pos":"LE","ovr":62},{"num":14,"name":"Piyawat Sornchai","pos":"ZAG","ovr":65},{"num":15,"name":"Thanin Ravee","pos":"LD","ovr":61},{"num":22,"name":"Korawit Niran","pos":"LE","ovr":67},{"num":6,"name":"Chaiwat Rithan","pos":"VOL","ovr":65},{"num":8,"name":"Vasin Korrat","pos":"MC","ovr":65},{"num":10,"name":"Tawan Phirun","pos":"MEI","ovr":65},{"num":16,"name":"Ronnachai Virot","pos":"VOL","ovr":66},{"num":17,"name":"Pakin Suthon","pos":"MC","ovr":65},{"num":18,"name":"Jirawat Kalen","pos":"MEI","ovr":63},{"num":20,"name":"Teerapol Nawin","pos":"MC","ovr":62},{"num":7,"name":"Aran Kittipong","pos":"PD","ovr":65},{"num":9,"name":"Suthin Varek","pos":"CA","ovr":65},{"num":11,"name":"Kavin Rattanai","pos":"PE","ovr":68},{"num":19,"name":"Niran Chayut","pos":"SA","ovr":63},{"num":21,"name":"Phumin Krais","pos":"PD","ovr":68},{"num":24,"name":"Wichan Tawan","pos":"PE","ovr":67},{"num":25,"name":"Narit Sombat","pos":"CA","ovr":67},{"num":26,"name":"Ravit Chanon","pos":"ATA","ovr":65}]},"JV":{"coach":"Márcio Gomes","formation":"433","players":[{"num":1,"name":"Rafael Monteiro","pos":"GOL","ovr":76},{"num":12,"name":"Matheus Barreto","pos":"GOL","ovr":74},{"num":2,"name":"Henrique Duarte","pos":"LD","ovr":73},{"num":4,"name":"João Pedro Martins","pos":"ZAG","ovr":72},{"num":14,"name":"Héctor Valenzuela","pos":"ZAG","ovr":76},{"num":15,"name":"Bruno Tavares","pos":"ZAG","ovr":73},{"num":13,"name":"Ruan Carvalho","pos":"LD","ovr":72},{"num":6,"name":"Pedro Henrique Alves","pos":"LE","ovr":78},{"num":16,"name":"Leandro Moreira","pos":"LE","ovr":72},{"num":5,"name":"Gustavo Ribeiro","pos":"VOL","ovr":79},{"num":17,"name":"Arthur Mendes","pos":"VOL","ovr":74},{"num":8,"name":"Felipe Rocha","pos":"MC","ovr":79},{"num":19,"name":"Diego Martins","pos":"MC","ovr":74},{"num":20,"name":"André Luiz","pos":"MC","ovr":72},{"num":10,"name":"Enzo Ferreira","pos":"MEI","ovr":73},{"num":21,"name":"Rafael Soares","pos":"MEI","ovr":72},{"num":23,"name":"Thiago Barros","pos":"MEI","ovr":73},{"num":7,"name":"Vinícius Moraes","pos":"PD","ovr":73},{"num":11,"name":"Samuel Costa","pos":"PE","ovr":78},{"num":24,"name":"João Vitor","pos":"PD","ovr":74},{"num":25,"name":"Wesley Santos","pos":"SA","ovr":75},{"num":9,"name":"Luan Oliveira","pos":"CA","ovr":77},{"num":26,"name":"Marcos Gabriel","pos":"CA","ovr":73}]},"KH":{"coach":"Carlos Andrade","formation":"433","players":[{"num":1,"name":"Matheus Cedeño","pos":"GOL","ovr":77},{"num":12,"name":"João Viteri","pos":"GOL","ovr":81},{"num":2,"name":"Lucas Andrade","pos":"LD","ovr":78},{"num":3,"name":"Gabriel Caicedo","pos":"ZAG","ovr":80},{"num":6,"name":"Bruno Zambrano","pos":"LE","ovr":81},{"num":13,"name":"Felipe Carvalho","pos":"ZAG","ovr":82},{"num":14,"name":"Martín Aguirre","pos":"LD","ovr":79},{"num":5,"name":"Pedro Almeida","pos":"VOL","ovr":77},{"num":16,"name":"André Castillo","pos":"VOL","ovr":76},{"num":8,"name":"Enzo Quiñónez","pos":"MC","ovr":80},{"num":15,"name":"Caio Salazar","pos":"MC","ovr":77},{"num":18,"name":"Bruno Torres","pos":"MC","ovr":78},{"num":10,"name":"Miguel Ferreira","pos":"MEI","ovr":77},{"num":17,"name":"Vinícius Paredes","pos":"MEI","ovr":79},{"num":20,"name":"Kevin Obando","pos":"MEI","ovr":81},{"num":7,"name":"João Arboleda","pos":"PD","ovr":77},{"num":11,"name":"Lucas Mendoza","pos":"PE","ovr":74},{"num":9,"name":"Bryan Caicedo","pos":"CA","ovr":77},{"num":19,"name":"Rafael Oliveira","pos":"SA","ovr":76},{"num":23,"name":"Davi Guerrero","pos":"ATA","ovr":74},{"num":22,"name":"Rafael Nogueira","pos":"GOL","ovr":77},{"num":4,"name":"Thiago Moreira","pos":"ZAG","ovr":78},{"num":21,"name":"Gabriel Santos","pos":"ATA","ovr":74}]},"IC":{"coach":"Kojo Asante","formation":"433","players":[{"num":1,"name":"Amani Koffi","pos":"GOL","ovr":81},{"num":12,"name":"Salif Ouattara","pos":"GOL","ovr":76},{"num":2,"name":"Kwame Mensah","pos":"LD","ovr":81},{"num":3,"name":"Tendai Moyo","pos":"ZAG","ovr":81},{"num":4,"name":"Bakari Diop","pos":"ZAG","ovr":79},{"num":6,"name":"Thabo Ndlovu","pos":"LE","ovr":80},{"num":14,"name":"Nuru Kabila","pos":"ZAG","ovr":75},{"num":16,"name":"Youssouf Diallo","pos":"LE","ovr":79},{"num":5,"name":"Gabriel Bernardt","pos":"VOL","ovr":73},{"num":17,"name":"Jean Kalombo","pos":"VOL","ovr":79},{"num":8,"name":"Elvis Okoye","pos":"MC","ovr":79},{"num":15,"name":"Samir Bamba","pos":"MC","ovr":78},{"num":10,"name":"Mandla Dlamini","pos":"MEI","ovr":83},{"num":11,"name":"Keyta Watanable","pos":"PE","ovr":77},{"num":9,"name":"Kelechi Adeyemi","pos":"CA","ovr":82},{"num":7,"name":"Aziz Mahamat","pos":"PD","ovr":78},{"num":19,"name":"Malik Sissoko","pos":"ATA","ovr":77},{"num":21,"name":"Hassan Aboubakar","pos":"ATA","ovr":78}]},"BD":{"coach":"Jürgen Klose","formation":"433","players":[{"num":1,"name":"Lukas von Berg","pos":"GOL","ovr":74},{"num":12,"name":"Murilo Santos","pos":"GOL","ovr":69},{"num":22,"name":"Callum Sterling","pos":"GOL","ovr":67},{"num":3,"name":"Maximilian Richter","pos":"ZAG","ovr":67},{"num":4,"name":"Gabriel Magno","pos":"ZAG","ovr":68},{"num":14,"name":"Harrison Vance","pos":"ZAG","ovr":71},{"num":15,"name":"Klaus Weiss","pos":"ZAG","ovr":73},{"num":2,"name":"Thiago Silva-Mendes","pos":"LD","ovr":70},{"num":13,"name":"Felix Hoffmann","pos":"LD","ovr":70},{"num":6,"name":"Kieran O'Connor","pos":"LE","ovr":70},{"num":16,"name":"Caio Vinícius","pos":"LE","ovr":70},{"num":5,"name":"Torben Lindner","pos":"VOL","ovr":68},{"num":17,"name":"Declan Finch","pos":"VOL","ovr":71},{"num":18,"name":"Sebastian Kroll","pos":"MC","ovr":66},{"num":20,"name":"Archie Ramsey","pos":"MC","ovr":72},{"num":10,"name":"Matheus Andrade","pos":"MEI","ovr":69},{"num":21,"name":"Fabian Gruber","pos":"MEI","ovr":68},{"num":19,"name":"Yuri Ferreira","pos":"PE","ovr":65},{"num":7,"name":"Ethan Walker","pos":"PD","ovr":73},{"num":23,"name":"Benedikt Vogel","pos":"PD","ovr":72},{"num":25,"name":"Jasper Thorne","pos":"SA","ovr":72},{"num":9,"name":"Henrik Brandt","pos":"CA","ovr":73},{"num":27,"name":"Callum Hughes","pos":"CA","ovr":73}]},"KB":{"coach":"Gregg Callaghan","formation":"433","players":[{"num":1,"name":"Ethan Brooks","pos":"GOL","ovr":64},{"num":12,"name":"Matheus Cavalcante","pos":"GOL","ovr":67},{"num":22,"name":"Dylan Mitchell","pos":"GOL","ovr":64},{"num":3,"name":"Cameron Miller","pos":"ZAG","ovr":62},{"num":4,"name":"Rodrigo Silveira","pos":"ZAG","ovr":65},{"num":14,"name":"Ethan Cole","pos":"ZAG","ovr":68},{"num":15,"name":"Gabriel Novaes","pos":"ZAG","ovr":70},{"num":13,"name":"Austin Hayes","pos":"LD","ovr":64},{"num":6,"name":"Jackson Reed","pos":"LE","ovr":67},{"num":16,"name":"Lucas Prado","pos":"LE","ovr":62},{"num":5,"name":"Carter Bennett","pos":"VOL","ovr":62},{"num":17,"name":"Thiago Alcântara-Mendes","pos":"VOL","ovr":63},{"num":8,"name":"Renan Cordeiro","pos":"MC","ovr":64},{"num":18,"name":"Logan O'Connor","pos":"MC","ovr":63},{"num":20,"name":"Murilo Barbosa","pos":"MC","ovr":66},{"num":10,"name":"Cole Harrison","pos":"MEI","ovr":71},{"num":19,"name":"Lucas Rocha","pos":"PE","ovr":65},{"num":7,"name":"Brandon Chase","pos":"PD","ovr":67},{"num":24,"name":"Arthur Barbosa","pos":"SA","ovr":64},{"num":9,"name":"Ryan Foster","pos":"CA","ovr":69},{"num":2,"name":"Caio Vinícius","pos":"LD","ovr":62},{"num":11,"name":"Matheus Andrade","pos":"MEI","ovr":62},{"num":21,"name":"Yuri Ferreira","pos":"PE","ovr":64}]},"LS":{"coach":"Zheng Zhi","formation":"433","players":[{"num":1,"name":"Wang Dalei","pos":"GOL","ovr":68},{"num":12,"name":"Yan Junling","pos":"GOL","ovr":73},{"num":22,"name":"Chen Wei","pos":"GOL","ovr":72},{"num":2,"name":"Zhang Linpeng","pos":"ZAG","ovr":67},{"num":3,"name":"Jiang Guangtai","pos":"ZAG","ovr":70},{"num":4,"name":"Zhu Chenjie","pos":"ZAG","ovr":71},{"num":13,"name":"Gao Zhunyi","pos":"ZAG","ovr":73},{"num":14,"name":"Zhou Dingyang","pos":"ZAG","ovr":76},{"num":24,"name":"Jiang Shenglong","pos":"ZAG","ovr":71},{"num":5,"name":"Deng Hanwen","pos":"LD","ovr":72},{"num":6,"name":"Li Lei","pos":"LE","ovr":73},{"num":16,"name":"Wang Shenchao","pos":"LD","ovr":73},{"num":21,"name":"Liu Yang","pos":"LE","ovr":70},{"num":8,"name":"Wu Xi","pos":"VOL","ovr":74},{"num":15,"name":"Xu Xin","pos":"VOL","ovr":67},{"num":25,"name":"Wang Shangyuan","pos":"VOL","ovr":68},{"num":29,"name":"Li Yuanyi","pos":"VOL","ovr":74},{"num":7,"name":"Chen Tian","pos":"MC","ovr":74},{"num":10,"name":"Zhang Xizhe","pos":"MEI","ovr":71},{"num":17,"name":"Xie Pengfei","pos":"MC","ovr":76},{"num":18,"name":"Dai Wai Tsun","pos":"MC","ovr":74},{"num":26,"name":"Gao Tianyi","pos":"MEI","ovr":69},{"num":11,"name":"Wei Shihao","pos":"PD","ovr":75},{"num":19,"name":"Lin Liangming","pos":"PE","ovr":71},{"num":20,"name":"Liu Binbin","pos":"PD","ovr":68},{"num":27,"name":"Chen Pu","pos":"PE","ovr":75},{"num":31,"name":"Fang Hao","pos":"PD","ovr":67},{"num":9,"name":"Zhang Yuning","pos":"CA","ovr":75},{"num":23,"name":"Tan Long","pos":"ATA","ovr":74},{"num":28,"name":"Xie Weijun","pos":"SA","ovr":73},{"num":30,"name":"Yang Xu","pos":"ATA","ovr":72},{"num":32,"name":"Guo Tianyu","pos":"ATA","ovr":74}]},"LB":{"coach":"Alejandro Ruiz","formation":"433","players":[{"num":1,"name":"Lorenzo Montenegro","pos":"GOL","ovr":77},{"num":2,"name":"Rafael Cordeiro","pos":"LD","ovr":76},{"num":3,"name":"Viktor Salazar","pos":"ZAG","ovr":79},{"num":4,"name":"Enzo Bastos","pos":"ZAG","ovr":79},{"num":6,"name":"Miguel Valente","pos":"LE","ovr":81},{"num":5,"name":"Diego Alcázar","pos":"VOL","ovr":76},{"num":8,"name":"Caio Montenegro","pos":"MC","ovr":80},{"num":10,"name":"Nicolás Ferraz","pos":"MEI","ovr":78},{"num":7,"name":"Adrián Velasco","pos":"PD","ovr":75},{"num":9,"name":"Thiago Monteiro","pos":"CA","ovr":81},{"num":11,"name":"Gabriel Navarro","pos":"PE","ovr":76}]},"RB":{"coach":"Raúl Espinoza","formation":"433","players":[{"num":1,"name":"Guillermo Salazar","pos":"GOL","ovr":80},{"num":2,"name":"Javier Montoya","pos":"LD","ovr":78},{"num":3,"name":"Emiliano Vargas","pos":"ZAG","ovr":79},{"num":4,"name":"Bruno Castellanos","pos":"ZAG","ovr":78},{"num":6,"name":"Ricardo Navarro","pos":"LE","ovr":77},{"num":5,"name":"Nicolás Valverde","pos":"VOL","ovr":79},{"num":8,"name":"Carlos Zamora","pos":"MC","ovr":78},{"num":10,"name":"Alejandro Fuentes","pos":"MEI","ovr":82},{"num":7,"name":"Diego Marín","pos":"PD","ovr":77},{"num":9,"name":"Santiago Herrera","pos":"CA","ovr":80},{"num":11,"name":"José Pepe Morales","pos":"PE","ovr":78}]},"RG":{"coach":"Victor Lobos","formation":"433","players":[{"num":1,"name":"Lucas Vance","pos":"GOL","ovr":78},{"num":12,"name":"Gabriel Ramos","pos":"GOL","ovr":73},{"num":2,"name":"Benjamin Hayes","pos":"LD","ovr":78},{"num":6,"name":"Enzo Rossi","pos":"LE","ovr":77},{"num":3,"name":"Rodrigo Torres","pos":"ZAG","ovr":79},{"num":4,"name":"Marcus Sterling","pos":"ZAG","ovr":78},{"num":14,"name":"Felipe Navarro","pos":"ZAG","ovr":75},{"num":16,"name":"Thiago Brooks","pos":"LE","ovr":74},{"num":13,"name":"Diego Delgado","pos":"ZAG","ovr":74},{"num":15,"name":"Andrej Petrovic","pos":"LD","ovr":73},{"num":5,"name":"Carlos Eduardo Ferreira","pos":"VOL","ovr":77},{"num":8,"name":"Samuel Reed","pos":"MC","ovr":77},{"num":10,"name":"Javier Morales","pos":"MEI","ovr":81},{"num":17,"name":"Adrian Cole","pos":"VOL","ovr":74},{"num":18,"name":"Bruno Fontes","pos":"MC","ovr":74},{"num":20,"name":"Matías Romero","pos":"VOL","ovr":73},{"num":21,"name":"Victor Hugo Martins","pos":"MC","ovr":75},{"num":7,"name":"Julian Vance","pos":"PD","ovr":77},{"num":9,"name":"Gonzalo Ibáñez","pos":"CA","ovr":80},{"num":11,"name":"Kevin Duprès","pos":"PE","ovr":76},{"num":19,"name":"David Lawson","pos":"CA","ovr":76},{"num":23,"name":"Thiago Lima","pos":"PD","ovr":74},{"num":25,"name":"Sebastiano Riva","pos":"CA","ovr":73}]},"AU":{"coach":"Suresh Iyer","formation":"433","players":[{"num":1,"name":"Manoj Kumar","pos":"GOL","ovr":77},{"num":12,"name":"Sanjay Nair","pos":"GOL","ovr":73},{"num":23,"name":"Rakesh Menon","pos":"GOL","ovr":72},{"num":2,"name":"Ajith Rajan","pos":"LD","ovr":75},{"num":3,"name":"Naveen Prasad","pos":"ZAG","ovr":74},{"num":4,"name":"Ganesh Pillai","pos":"ZAG","ovr":75},{"num":13,"name":"Vinod Krishnan","pos":"LE","ovr":74},{"num":5,"name":"Dileep Nambiar","pos":"ZAG","ovr":73},{"num":14,"name":"Mahendra Rao","pos":"ZAG","ovr":72},{"num":15,"name":"Ashok Babu","pos":"LD","ovr":72},{"num":22,"name":"Prakash Das","pos":"LE","ovr":71},{"num":6,"name":"Rajesh Menon","pos":"VOL","ovr":75},{"num":8,"name":"Deepak Joshi","pos":"MC","ovr":78},{"num":10,"name":"Santosh Reddy","pos":"MEI","ovr":82},{"num":16,"name":"Mohan Lal","pos":"VOL","ovr":74},{"num":17,"name":"Ravi Shankar","pos":"MC","ovr":76},{"num":18,"name":"Kiran Bhat","pos":"MEI","ovr":75},{"num":20,"name":"Vijay Shetty","pos":"MC","ovr":74},{"num":7,"name":"Anand Rao","pos":"PD","ovr":80},{"num":11,"name":"Pradeep Kumar","pos":"PE","ovr":78},{"num":19,"name":"Sunil Menon","pos":"SA","ovr":79},{"num":21,"name":"Harish Rao","pos":"PD","ovr":75},{"num":24,"name":"Murali Nair","pos":"PE","ovr":74},{"num":25,"name":"Santhosh Babu","pos":"CA","ovr":77},{"num":26,"name":"Gopal Krishnan","pos":"ATA","ovr":74}]},"AS":{"coach":"Alejandro Ferrer","formation":"433","players":[{"num":1,"name":"Gabriel Montaro","pos":"GOL","ovr":76},{"num":12,"name":"Nikolas Vieri","pos":"GOL","ovr":73},{"num":22,"name":"Rafael Dorne","pos":"GOL","ovr":72},{"num":5,"name":"Lucas Ramires","pos":"LD","ovr":74},{"num":6,"name":"Matteo Silva","pos":"LE","ovr":74},{"num":2,"name":"Lorenzo Bastien","pos":"ZAG","ovr":74},{"num":4,"name":"Enrico Salvat","pos":"ZAG","ovr":75},{"num":3,"name":"Diego Navarro","pos":"ZAG","ovr":73},{"num":13,"name":"Caetano Moura","pos":"ZAG","ovr":72},{"num":14,"name":"Ivan Dragovic","pos":"ZAG","ovr":74},{"num":24,"name":"Thiago Ventura","pos":"ZAG","ovr":71},{"num":16,"name":"Adrian Costa","pos":"LD","ovr":72},{"num":21,"name":"Bruno Castell","pos":"LE","ovr":71},{"num":8,"name":"Dante Valeri","pos":"VOL","ovr":78},{"num":7,"name":"Nicolas Ferran","pos":"MC","ovr":76},{"num":10,"name":"Lorenzo Kaiser","pos":"MEI","ovr":80},{"num":15,"name":"Victor Soren","pos":"VOL","ovr":74},{"num":25,"name":"Gael Montreux","pos":"VOL","ovr":72},{"num":17,"name":"Rafael Solari","pos":"MC","ovr":74},{"num":18,"name":"Enzo Valmont","pos":"MC","ovr":73},{"num":11,"name":"Kai Ventura","pos":"PD","ovr":76},{"num":9,"name":"Valentino Cruz","pos":"CA","ovr":81},{"num":19,"name":"Thiago Raven","pos":"PE","ovr":75},{"num":20,"name":"Adrian Falk","pos":"PD","ovr":73},{"num":27,"name":"Gabriel Voss","pos":"PE","ovr":72},{"num":23,"name":"Santiago Rivas","pos":"ATA","ovr":74},{"num":28,"name":"Leon Ardent","pos":"SA","ovr":73},{"num":30,"name":"Miguel Santoro","pos":"ATA","ovr":72}]},"IL":{"coach":"Kenji Moriyama","formation":"433","players":[{"num":1,"name":"Haruto Saitō","pos":"GOL","ovr":73},{"num":12,"name":"Kōta Suzuki","pos":"GOL","ovr":70},{"num":2,"name":"Ren Takahashi","pos":"LD","ovr":72},{"num":4,"name":"Daiki Nakamura","pos":"ZAG","ovr":73},{"num":5,"name":"Kaito Watanabe","pos":"ZAG","ovr":72},{"num":3,"name":"Yūto Kobayashi","pos":"LE","ovr":71},{"num":13,"name":"Shōgo Hasegawa","pos":"ZAG","ovr":69},{"num":14,"name":"Keisuke Andō","pos":"LD","ovr":68},{"num":6,"name":"Sōta Yamamoto","pos":"VOL","ovr":72},{"num":8,"name":"Ryōhei Tanaka","pos":"MC","ovr":73},{"num":10,"name":"Akira Fujimoto","pos":"MEI","ovr":77},{"num":15,"name":"Kazuki Mori","pos":"VOL","ovr":69},{"num":16,"name":"Masato Kitagawa","pos":"MC","ovr":68},{"num":7,"name":"Shun Matsumoto","pos":"PD","ovr":74},{"num":9,"name":"Hayato Ishikawa","pos":"CA","ovr":74},{"num":11,"name":"Tsubasa Aoki","pos":"PE","ovr":73},{"num":17,"name":"Riku Okamoto","pos":"PD","ovr":69},{"num":18,"name":"Naoki Kuroda","pos":"ATA","ovr":68}]},"GL":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Tiago Ramos","pos":"GOL","ovr":77},{"num":12,"name":"Bruno Correia","pos":"GOL","ovr":74},{"num":22,"name":"Felipe Andrade","pos":"GOL","ovr":73},{"num":2,"name":"André Lins","pos":"LD","ovr":76},{"num":13,"name":"Vitor Hugo","pos":"LD","ovr":74},{"num":3,"name":"Rafael Montenegro","pos":"ZAG","ovr":78},{"num":4,"name":"Diego Sales","pos":"ZAG","ovr":77},{"num":14,"name":"Caio Nogueira","pos":"ZAG","ovr":75},{"num":6,"name":"Gabriel Farias","pos":"LE","ovr":76},{"num":16,"name":"Igor Tavares","pos":"LE","ovr":75},{"num":5,"name":"Sérgio Prado","pos":"VOL","ovr":77},{"num":8,"name":"Renan Duarte","pos":"VOL","ovr":75},{"num":7,"name":"Thiago Barreto","pos":"MC","ovr":78},{"num":18,"name":"Henrique Alves","pos":"MC","ovr":76},{"num":10,"name":"Rafael Galvão","pos":"MEI","ovr":82},{"num":11,"name":"João Pedro","pos":"PD","ovr":79},{"num":19,"name":"Luan Ferreira","pos":"PD","ovr":76},{"num":17,"name":"Nicolas Prado","pos":"PE","ovr":78},{"num":20,"name":"Samuel Reis","pos":"PE","ovr":75},{"num":9,"name":"Bruno Fagundes","pos":"CA","ovr":80},{"num":21,"name":"Enzo Carvalho","pos":"CA","ovr":77},{"num":23,"name":"Arthur Mendonça","pos":"ATA","ovr":76}]},"AA":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Eduardo Pires","pos":"GOL","ovr":76},{"num":12,"name":"Marcos Vieira","pos":"GOL","ovr":73},{"num":22,"name":"Paulo Sérgio","pos":"GOL","ovr":72},{"num":2,"name":"Rodrigo Farias","pos":"LD","ovr":75},{"num":13,"name":"Felipe Cunha","pos":"LD","ovr":73},{"num":3,"name":"Antônio Silva","pos":"ZAG","ovr":77},{"num":4,"name":"Carlos Eduardo","pos":"ZAG","ovr":76},{"num":14,"name":"João Batista","pos":"ZAG","ovr":74},{"num":6,"name":"Daniel Rocha","pos":"LE","ovr":75},{"num":16,"name":"Leandro Santos","pos":"LE","ovr":74},{"num":5,"name":"Gustavo Lima","pos":"VOL","ovr":76},{"num":8,"name":"Rafael Teixeira","pos":"VOL","ovr":74},{"num":7,"name":"Thiago Cardoso","pos":"MC","ovr":77},{"num":18,"name":"André Souza","pos":"MC","ovr":75},{"num":10,"name":"Lucas Mendes","pos":"MEI","ovr":79},{"num":19,"name":"Vinícius Ramos","pos":"PD","ovr":78},{"num":17,"name":"Caio Ribeiro","pos":"PD","ovr":75},{"num":11,"name":"Dutas","pos":"PE","ovr":78},{"num":20,"name":"Pedro Lucas","pos":"PE","ovr":74},{"num":9,"name":"Matheus Aparecido","pos":"CA","ovr":81},{"num":21,"name":"Gabriel Nunes","pos":"CA","ovr":76},{"num":23,"name":"Igor Santana","pos":"ATA","ovr":75}]},"UC":{"coach":"Olivier Marchand","formation":"433","players":[{"num":1,"name":"Antoine Moreau","pos":"GOL","ovr":75},{"num":12,"name":"Hugo Pelletier","pos":"GOL","ovr":72},{"num":2,"name":"Luc Garnier","pos":"LD","ovr":76},{"num":4,"name":"Théo Dubois","pos":"ZAG","ovr":75},{"num":5,"name":"Maxime Laurent","pos":"ZAG","ovr":74},{"num":3,"name":"Julien Fournier","pos":"LE","ovr":74},{"num":13,"name":"Raphaël Fontaine","pos":"ZAG","ovr":73},{"num":14,"name":"Quentin Morel","pos":"LD","ovr":73},{"num":6,"name":"Clément Bernard","pos":"VOL","ovr":76},{"num":8,"name":"Adrien Rousseau","pos":"MC","ovr":75},{"num":10,"name":"Valentin Chevalier","pos":"MEI","ovr":73},{"num":15,"name":"Jules Barbier","pos":"VOL","ovr":74},{"num":16,"name":"Émile Charpentier","pos":"MEI","ovr":74},{"num":7,"name":"Louis Mercier","pos":"PD","ovr":80},{"num":9,"name":"Gabriel Delacroix","pos":"CA","ovr":78},{"num":11,"name":"Nicolas Beaumont","pos":"PE","ovr":77},{"num":17,"name":"Simon Lefèvre","pos":"PD","ovr":76},{"num":18,"name":"Lucas Perrot","pos":"ATA","ovr":75}]},"JU":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Aaron Fletcher","pos":"GOL","ovr":79},{"num":12,"name":"Scott Jennings","pos":"GOL","ovr":76},{"num":22,"name":"Peter Novak","pos":"GOL","ovr":75},{"num":2,"name":"Joshua Reed","pos":"LD","ovr":77},{"num":13,"name":"Connor Hayes","pos":"LD","ovr":75},{"num":4,"name":"William Foster","pos":"ZAG","ovr":80},{"num":5,"name":"Thomas Blake","pos":"ZAG","ovr":79},{"num":14,"name":"Henry Walsh","pos":"ZAG","ovr":77},{"num":3,"name":"Matthew Shaw","pos":"LE","ovr":78},{"num":16,"name":"Daniel Price","pos":"LE","ovr":76},{"num":6,"name":"Oliver Hayes","pos":"VOL","ovr":79},{"num":8,"name":"Liam Connor","pos":"VOL","ovr":77},{"num":7,"name":"Ethan Wright","pos":"MC","ovr":80},{"num":18,"name":"Jacob Miller","pos":"MC","ovr":78},{"num":10,"name":"Ryan Mitchell","pos":"MEI","ovr":82},{"num":11,"name":"Owen Clarke","pos":"PD","ovr":81},{"num":19,"name":"Dylan Ross","pos":"PD","ovr":78},{"num":17,"name":"Jayden Price","pos":"PE","ovr":80},{"num":20,"name":"Adam Foster","pos":"PE","ovr":77},{"num":9,"name":"Ethan Cole","pos":"CA","ovr":84},{"num":21,"name":"Mason Reed","pos":"CA","ovr":80},{"num":23,"name":"Caleb Hughes","pos":"ATA","ovr":79}]},"SB":{"coach":"Virgínio Junior","formation":"433","players":[{"num":1,"name":"Ethan Shore","pos":"GOL","ovr":76},{"num":12,"name":"Lucas Moreno","pos":"GOL","ovr":73},{"num":22,"name":"Noah Marlin","pos":"GOL","ovr":72},{"num":3,"name":"Victor Lang","pos":"ZAG","ovr":78},{"num":4,"name":"Samuel Costa","pos":"ZAG","ovr":77},{"num":14,"name":"Oliver Stone","pos":"ZAG","ovr":75},{"num":15,"name":"Rafael Mendez","pos":"ZAG","ovr":75},{"num":24,"name":"Esteban Rojas","pos":"ZAG","ovr":74},{"num":25,"name":"Enzo Coral","pos":"ZAG","ovr":73},{"num":2,"name":"Daniel Wave","pos":"LD","ovr":73},{"num":13,"name":"Ryan Fletcher","pos":"LD","ovr":75},{"num":6,"name":"Marco Silveira","pos":"LE","ovr":75},{"num":16,"name":"Pedro Ocean","pos":"LE","ovr":75},{"num":5,"name":"Anthony Reef","pos":"VOL","ovr":81},{"num":8,"name":"Caio Navarro","pos":"VOL","ovr":77},{"num":26,"name":"Mateo Castillo","pos":"MC","ovr":76},{"num":7,"name":"Liam Parker","pos":"MC","ovr":75},{"num":18,"name":"Bruno Torres","pos":"MC","ovr":74},{"num":10,"name":"Rafael Souza","pos":"MEI","ovr":75},{"num":27,"name":"André Coast","pos":"MEI","ovr":75},{"num":11,"name":"Kauan Henrique","pos":"PD","ovr":79},{"num":19,"name":"Logan Skye","pos":"PD","ovr":78},{"num":17,"name":"Vinícius Maré","pos":"PE","ovr":78},{"num":20,"name":"Diego Horizon","pos":"PE","ovr":76},{"num":9,"name":"Caleb Storm","pos":"ATA","ovr":76},{"num":21,"name":"Arthur Blaze","pos":"ATA","ovr":75},{"num":23,"name":"Pedro Brisa","pos":"ATA","ovr":75},{"num":28,"name":"Matteo Ricci","pos":"ATA","ovr":75}]},"BA":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Jonas Keller","pos":"GOL","ovr":73},{"num":12,"name":"Lukas Berger","pos":"GOL","ovr":71},{"num":22,"name":"Tim Schneider","pos":"GOL","ovr":70},{"num":2,"name":"Max Hoffmann","pos":"LD","ovr":72},{"num":13,"name":"Paul Richter","pos":"LD","ovr":70},{"num":3,"name":"Jonas Weber","pos":"ZAG","ovr":74},{"num":4,"name":"Stefan Koch","pos":"ZAG","ovr":73},{"num":14,"name":"David Neumann","pos":"ZAG","ovr":71},{"num":6,"name":"Moritz Lange","pos":"LE","ovr":72},{"num":16,"name":"Jan Petersen","pos":"LE","ovr":70},{"num":5,"name":"Niklas Wolf","pos":"VOL","ovr":73},{"num":8,"name":"Tobias Frank","pos":"VOL","ovr":71},{"num":7,"name":"Leon Fischer","pos":"MC","ovr":74},{"num":18,"name":"Emil Krause","pos":"MC","ovr":72},{"num":10,"name":"Felix Wagner","pos":"MEI","ovr":78},{"num":11,"name":"Julian Meyer","pos":"PD","ovr":75},{"num":19,"name":"Ben Zimmermann","pos":"PD","ovr":72},{"num":17,"name":"David Roth","pos":"PE","ovr":74},{"num":20,"name":"Simon Adler","pos":"PE","ovr":71},{"num":9,"name":"Marco Steiner","pos":"CA","ovr":76},{"num":21,"name":"Andreas Vogel","pos":"CA","ovr":73},{"num":23,"name":"Kevin Schwarz","pos":"ATA","ovr":72}]},"JS":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Aaron Blake","pos":"GOL","ovr":73},{"num":12,"name":"Kyle Mercer","pos":"GOL","ovr":71},{"num":22,"name":"Ian Doyle","pos":"GOL","ovr":70},{"num":2,"name":"Chris Nolan","pos":"LD","ovr":72},{"num":13,"name":"Pat Sullivan","pos":"LD","ovr":70},{"num":3,"name":"Brian Walsh","pos":"ZAG","ovr":74},{"num":4,"name":"Eric Dalton","pos":"ZAG","ovr":73},{"num":14,"name":"Mark Spencer","pos":"ZAG","ovr":71},{"num":6,"name":"Kevin Ross","pos":"LE","ovr":72},{"num":16,"name":"Tony Marsh","pos":"LE","ovr":70},{"num":5,"name":"Steve Barker","pos":"VOL","ovr":73},{"num":8,"name":"Gary Stone","pos":"VOL","ovr":71},{"num":7,"name":"Alan Pierce","pos":"MC","ovr":74},{"num":18,"name":"Ron Hale","pos":"MC","ovr":72},{"num":10,"name":"Derek Lawson","pos":"MEI","ovr":78},{"num":11,"name":"Jason Cole","pos":"PD","ovr":75},{"num":19,"name":"Mike Thornton","pos":"PD","ovr":72},{"num":17,"name":"Carl Benson","pos":"PE","ovr":74},{"num":20,"name":"Neil Carver","pos":"PE","ovr":71},{"num":9,"name":"Victor Lang","pos":"CA","ovr":76},{"num":21,"name":"Oscar Finch","pos":"CA","ovr":73},{"num":23,"name":"Hugo Barnett","pos":"ATA","ovr":72}]},"CH":{"coach":"Anatoly Petrov","formation":"433","players":[{"num":1,"name":"Maksim Volkov","pos":"GOL","ovr":70},{"num":2,"name":"Dmitri Sokolov","pos":"GOL","ovr":68},{"num":3,"name":"Grigori Antonov","pos":"GOL","ovr":67},{"num":4,"name":"Alexei Orlov","pos":"ZAG","ovr":71},{"num":5,"name":"Boris Popov","pos":"ZAG","ovr":70},{"num":6,"name":"Nikolai Ivanov","pos":"ZAG","ovr":69},{"num":7,"name":"Kirill Kuznetsov","pos":"ZAG","ovr":69},{"num":8,"name":"Vladimir Kozlov","pos":"LD","ovr":68},{"num":9,"name":"Viktor Khasanov","pos":"LE","ovr":67},{"num":10,"name":"Lev Lebedev","pos":"LD","ovr":67},{"num":11,"name":"Artem Pavlov","pos":"LE","ovr":69},{"num":12,"name":"Roman Semenov","pos":"VOL","ovr":75},{"num":13,"name":"Denis Vinogradov","pos":"VOL","ovr":71},{"num":14,"name":"Anton Bogdanov","pos":"MC","ovr":70},{"num":15,"name":"Danil Gromov","pos":"MC","ovr":69},{"num":16,"name":"Vadim Karpov","pos":"MC","ovr":68},{"num":17,"name":"Pavel Frolov","pos":"MEI","ovr":69},{"num":18,"name":"Yury Nikitin","pos":"MEI","ovr":69},{"num":19,"name":"Sergei Belov","pos":"PE","ovr":73},{"num":20,"name":"Stanislav Komarov","pos":"PD","ovr":72},{"num":21,"name":"Oleg Polyakov","pos":"PE","ovr":71},{"num":22,"name":"Mikhail Zhukov","pos":"PD","ovr":70},{"num":23,"name":"Vasili Tarasov","pos":"SA","ovr":69},{"num":24,"name":"Konstantin Sorokin","pos":"SA","ovr":69},{"num":25,"name":"Ruslan Golubev","pos":"CA","ovr":68},{"num":26,"name":"Timur Aliev","pos":"CA","ovr":69}]},"GE":{"coach":"A definir","formation":"442","players":[{"num":1,"name":"Caio Ferreira","pos":"GOL","ovr":72},{"num":12,"name":"Bruno Macedo","pos":"GOL","ovr":70},{"num":22,"name":"Diego Ramos","pos":"GOL","ovr":69},{"num":2,"name":"Rafael Pinto","pos":"LD","ovr":71},{"num":13,"name":"Lucas Pinheiro","pos":"LD","ovr":69},{"num":4,"name":"Thiago Moraes","pos":"ZAG","ovr":73},{"num":5,"name":"André Barros","pos":"ZAG","ovr":72},{"num":14,"name":"Felipe Rodrigues","pos":"ZAG","ovr":70},{"num":15,"name":"Igor Matos","pos":"ZAG","ovr":69},{"num":3,"name":"Vinícius Lopes","pos":"LE","ovr":71},{"num":16,"name":"João Miguel","pos":"LE","ovr":69},{"num":23,"name":"Pedro Augusto","pos":"LE","ovr":68},{"num":7,"name":"Gustavo Nunes","pos":"PD","ovr":73},{"num":17,"name":"Renan Silva","pos":"PD","ovr":71},{"num":8,"name":"Matheus Costa","pos":"MC","ovr":73},{"num":6,"name":"Leandro Dias","pos":"MC","ovr":72},{"num":18,"name":"Otávio Reis","pos":"MC","ovr":70},{"num":11,"name":"Rodrigo Alves","pos":"PE","ovr":73},{"num":20,"name":"Caio Santos","pos":"PE","ovr":70},{"num":9,"name":"Gabriel Monteiro","pos":"CA","ovr":77},{"num":10,"name":"Felipe Cardoso","pos":"SA","ovr":75},{"num":19,"name":"Diego Ferreira","pos":"ATA","ovr":71}]},"BN":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Antônio Carlos","pos":"GOL","ovr":73},{"num":12,"name":"Paulo Roberto","pos":"GOL","ovr":71},{"num":22,"name":"Marcos Paulo","pos":"GOL","ovr":70},{"num":2,"name":"José Silva","pos":"LD","ovr":72},{"num":13,"name":"Carlos Alberto","pos":"LD","ovr":70},{"num":3,"name":"Luiz Fernando","pos":"ZAG","ovr":74},{"num":4,"name":"Roberto Lima","pos":"ZAG","ovr":73},{"num":14,"name":"Sérgio Mendes","pos":"ZAG","ovr":71},{"num":6,"name":"Francisco Neto","pos":"LE","ovr":72},{"num":16,"name":"Ricardo Gomes","pos":"LE","ovr":70},{"num":5,"name":"Edson Ribeiro","pos":"VOL","ovr":73},{"num":8,"name":"Valdir Souza","pos":"VOL","ovr":71},{"num":7,"name":"Márcio Vieira","pos":"MC","ovr":74},{"num":18,"name":"Cláudio Pinto","pos":"MC","ovr":72},{"num":10,"name":"Rafael Duarte","pos":"MEI","ovr":78},{"num":11,"name":"Alex Sandro","pos":"PD","ovr":75},{"num":19,"name":"Wesley Alves","pos":"PD","ovr":72},{"num":17,"name":"Douglas Lima","pos":"PE","ovr":74},{"num":20,"name":"Everaldo Cruz","pos":"PE","ovr":71},{"num":9,"name":"Anderson Silva","pos":"CA","ovr":76},{"num":21,"name":"Ronaldo Pereira","pos":"CA","ovr":73},{"num":23,"name":"Adriano Costa","pos":"ATA","ovr":72}]},"LF":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Gabriel Peixoto","pos":"GOL","ovr":69},{"num":12,"name":"Lucas Miranda","pos":"GOL","ovr":67},{"num":22,"name":"Rafael Dutra","pos":"GOL","ovr":66},{"num":2,"name":"Thiago Costa","pos":"LD","ovr":68},{"num":13,"name":"Bruno Azevedo","pos":"LD","ovr":66},{"num":3,"name":"Felipe Nunes","pos":"ZAG","ovr":70},{"num":4,"name":"André Vieira","pos":"ZAG","ovr":69},{"num":14,"name":"Caio Mendes","pos":"ZAG","ovr":67},{"num":6,"name":"João Gabriel","pos":"LE","ovr":68},{"num":16,"name":"Pedro Ivo","pos":"LE","ovr":66},{"num":5,"name":"Gustavo Pires","pos":"VOL","ovr":69},{"num":8,"name":"Sérgio Lemos","pos":"VOL","ovr":67},{"num":7,"name":"Matheus Rio","pos":"MC","ovr":70},{"num":18,"name":"Igor Farias","pos":"MC","ovr":68},{"num":10,"name":"Enzo Marinho","pos":"MEI","ovr":74},{"num":11,"name":"Luan Barros","pos":"PD","ovr":71},{"num":19,"name":"Nicolas Ferreira","pos":"PD","ovr":68},{"num":17,"name":"Samuel Rocha","pos":"PE","ovr":70},{"num":20,"name":"Arthur Melo","pos":"PE","ovr":67},{"num":9,"name":"Bruno Marinho","pos":"CA","ovr":72},{"num":21,"name":"Vitor Sales","pos":"CA","ovr":69},{"num":23,"name":"Davi Santos","pos":"ATA","ovr":68}]},"NS":{"coach":"A definir","formation":"442","players":[{"num":1,"name":"Evan Brooks","pos":"GOL","ovr":74},{"num":12,"name":"Caleb Turner","pos":"GOL","ovr":72},{"num":22,"name":"Landon Pierce","pos":"GOL","ovr":71},{"num":2,"name":"Hunter Walsh","pos":"LD","ovr":73},{"num":13,"name":"Colin Barrett","pos":"LD","ovr":71},{"num":4,"name":"Blake Morrison","pos":"ZAG","ovr":75},{"num":5,"name":"Dylan Foster","pos":"ZAG","ovr":74},{"num":14,"name":"Grant Lawson","pos":"ZAG","ovr":72},{"num":15,"name":"Chase Elliott","pos":"ZAG","ovr":71},{"num":3,"name":"Austin Gray","pos":"LE","ovr":73},{"num":16,"name":"Jordan Hayes","pos":"LE","ovr":71},{"num":23,"name":"Cody Marshall","pos":"LE","ovr":70},{"num":7,"name":"Brandon Cole","pos":"PD","ovr":75},{"num":17,"name":"Devon Parker","pos":"PD","ovr":72},{"num":8,"name":"Justin Reed","pos":"MC","ovr":75},{"num":6,"name":"Kyle Morgan","pos":"MC","ovr":74},{"num":18,"name":"Aaron Scott","pos":"MC","ovr":72},{"num":11,"name":"Nathan Wright","pos":"PE","ovr":75},{"num":20,"name":"Sean Kelly","pos":"PE","ovr":72},{"num":9,"name":"Owen Parker","pos":"CA","ovr":78},{"num":10,"name":"Ryan Carter","pos":"SA","ovr":79},{"num":19,"name":"Zachary Ford","pos":"ATA","ovr":73}]},"HR":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Wei Zhang","pos":"GOL","ovr":72},{"num":12,"name":"Marcus Lee","pos":"GOL","ovr":70},{"num":22,"name":"Alan Cheung","pos":"GOL","ovr":69},{"num":2,"name":"Tommy Lau","pos":"LD","ovr":71},{"num":13,"name":"Peter Ho","pos":"LD","ovr":69},{"num":3,"name":"Kevin Lam","pos":"ZAG","ovr":73},{"num":4,"name":"Brian Cheng","pos":"ZAG","ovr":72},{"num":14,"name":"Simon Yip","pos":"ZAG","ovr":70},{"num":6,"name":"Andy Tse","pos":"LE","ovr":71},{"num":16,"name":"Jason Kwok","pos":"LE","ovr":69},{"num":5,"name":"Michael Ng","pos":"VOL","ovr":72},{"num":8,"name":"David Leung","pos":"VOL","ovr":70},{"num":7,"name":"Chris Ma","pos":"MC","ovr":73},{"num":18,"name":"Paul Chow","pos":"MC","ovr":71},{"num":10,"name":"Daniel Wong","pos":"MEI","ovr":77},{"num":11,"name":"Steven Fung","pos":"PD","ovr":74},{"num":19,"name":"Eric Tang","pos":"PD","ovr":71},{"num":17,"name":"Kenny Liu","pos":"PE","ovr":73},{"num":20,"name":"Raymond So","pos":"PE","ovr":70},{"num":9,"name":"Tony Chan","pos":"CA","ovr":75},{"num":21,"name":"Victor Yuen","pos":"CA","ovr":72},{"num":23,"name":"Leo Mak","pos":"ATA","ovr":71}]},"NI":{"coach":"A definir","formation":"433","players":[{"num":1,"name":"Harry Quinn","pos":"GOL","ovr":69},{"num":12,"name":"George Bell","pos":"GOL","ovr":67},{"num":22,"name":"Tom Riggs","pos":"GOL","ovr":66},{"num":2,"name":"Ben Walsh","pos":"LD","ovr":68},{"num":13,"name":"Sam Doyle","pos":"LD","ovr":66},{"num":3,"name":"Joe Barker","pos":"ZAG","ovr":70},{"num":4,"name":"Will Sutton","pos":"ZAG","ovr":69},{"num":14,"name":"Fred Marsh","pos":"ZAG","ovr":67},{"num":6,"name":"Charlie Day","pos":"LE","ovr":68},{"num":16,"name":"Alfie Croft","pos":"LE","ovr":66},{"num":5,"name":"Archie Lamb","pos":"VOL","ovr":69},{"num":8,"name":"Teddy Frost","pos":"VOL","ovr":67},{"num":7,"name":"Freddie Cole","pos":"MC","ovr":70},{"num":18,"name":"Stanley Roy","pos":"MC","ovr":68},{"num":10,"name":"Jack Sullivan","pos":"MEI","ovr":74},{"num":11,"name":"Ollie Barnes","pos":"PD","ovr":71},{"num":19,"name":"Reggie Hall","pos":"PD","ovr":68},{"num":17,"name":"Bertie Shaw","pos":"PE","ovr":70},{"num":20,"name":"Ernie Cole","pos":"PE","ovr":67},{"num":9,"name":"Albie Fox","pos":"CA","ovr":72},{"num":21,"name":"Gus Turner","pos":"CA","ovr":69},{"num":23,"name":"Monty Reed","pos":"ATA","ovr":68}]},"SP":{"coach":"A definir","formation":"442","players":[{"num":1,"name":"Dan Mercer","pos":"GOL","ovr":72},{"num":12,"name":"Rob Field","pos":"GOL","ovr":70},{"num":22,"name":"Pete Sanders","pos":"GOL","ovr":69},{"num":2,"name":"Will Porter","pos":"LD","ovr":71},{"num":13,"name":"Lee Harper","pos":"LD","ovr":69},{"num":4,"name":"Max Irons","pos":"ZAG","ovr":73},{"num":5,"name":"Sam Bolton","pos":"ZAG","ovr":72},{"num":14,"name":"Jay Crane","pos":"ZAG","ovr":70},{"num":15,"name":"Kev Marsh","pos":"ZAG","ovr":69},{"num":3,"name":"Ash Webb","pos":"LE","ovr":71},{"num":16,"name":"Dean Frost","pos":"LE","ovr":69},{"num":23,"name":"Carl Yates","pos":"LE","ovr":68},{"num":7,"name":"Niall Byrne","pos":"PD","ovr":73},{"num":17,"name":"Ross Daly","pos":"PD","ovr":71},{"num":8,"name":"Gary Locke","pos":"MC","ovr":73},{"num":6,"name":"Steve Gunn","pos":"MC","ovr":72},{"num":18,"name":"Paul Trent","pos":"MC","ovr":70},{"num":11,"name":"Dave Wren","pos":"PE","ovr":73},{"num":20,"name":"Mick Doyle","pos":"PE","ovr":70},{"num":9,"name":"Alan Cross","pos":"CA","ovr":77},{"num":10,"name":"Tom Hargreaves","pos":"SA","ovr":75},{"num":19,"name":"John Slater","pos":"ATA","ovr":71}]}}}
+{
+ "versao": "2026-12-18",
+ "data": "2026-12-18",
+ "times": {
+  "MF": {
+   "coach": "Lobarios Junior",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Alejandro Torres",
+     "pos": "GOL",
+     "ovr": 79
+    },
+    {
+     "num": 12,
+     "name": "Stefan Müller",
+     "pos": "GOL",
+     "ovr": 79
+    },
+    {
+     "num": 22,
+     "name": "Daniel Kovács",
+     "pos": "GOL",
+     "ovr": 80
+    },
+    {
+     "num": 2,
+     "name": "Marco De Luca",
+     "pos": "LD",
+     "ovr": 84
+    },
+    {
+     "num": 6,
+     "name": "Tomas Rivera",
+     "pos": "LE",
+     "ovr": 80
+    },
+    {
+     "num": 3,
+     "name": "Victor Ivanov",
+     "pos": "ZAG",
+     "ovr": 86
+    },
+    {
+     "num": 4,
+     "name": "Samuel Becker",
+     "pos": "ZAG",
+     "ovr": 86
+    },
+    {
+     "num": 14,
+     "name": "André Santos",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 16,
+     "name": "Luis Cabrera",
+     "pos": "LD",
+     "ovr": 82
+    },
+    {
+     "num": 5,
+     "name": "Bruno Falcão",
+     "pos": "VOL",
+     "ovr": 81
+    },
+    {
+     "num": 8,
+     "name": "Martin Schneider",
+     "pos": "MC",
+     "ovr": 81
+    },
+    {
+     "num": 18,
+     "name": "Pablo Rojas",
+     "pos": "MEI",
+     "ovr": 88
+    },
+    {
+     "num": 10,
+     "name": "Fernando Salgado",
+     "pos": "MEI",
+     "ovr": 86
+    },
+    {
+     "num": 15,
+     "name": "Kevin Brooks",
+     "pos": "MC",
+     "ovr": 83
+    },
+    {
+     "num": 20,
+     "name": "Yassine Benali",
+     "pos": "MEI",
+     "ovr": 85
+    },
+    {
+     "num": 9,
+     "name": "Rodrigo Peña",
+     "pos": "CA",
+     "ovr": 78
+    },
+    {
+     "num": 11,
+     "name": "Lucas Moreno",
+     "pos": "PD",
+     "ovr": 86
+    },
+    {
+     "num": 7,
+     "name": "Ethan Parker",
+     "pos": "PE",
+     "ovr": 81
+    },
+    {
+     "num": 17,
+     "name": "Omar Khalil",
+     "pos": "SA",
+     "ovr": 80
+    },
+    {
+     "num": 19,
+     "name": "Thiago Nunes",
+     "pos": "ATA",
+     "ovr": 79
+    },
+    {
+     "num": 21,
+     "name": "Miguel Álvarez",
+     "pos": "ATA",
+     "ovr": 80
+    }
+   ]
+  },
+  "SS": {
+   "coach": "Manuel Messias",
+   "formation": "442",
+   "players": [
+    {
+     "num": 1,
+     "name": "Henrique",
+     "pos": "GOL",
+     "ovr": 76
+    },
+    {
+     "num": 34,
+     "name": "Kenji Nakamura",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 12,
+     "name": "Lucas Fernández",
+     "pos": "GOL",
+     "ovr": 75
+    },
+    {
+     "num": 3,
+     "name": "Matteo Bianchi",
+     "pos": "ZAG",
+     "ovr": 76
+    },
+    {
+     "num": 4,
+     "name": "Hiroshi Tanaka",
+     "pos": "ZAG",
+     "ovr": 76
+    },
+    {
+     "num": 45,
+     "name": "Joshua Kendrick",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 67,
+     "name": "Ryan Levinsky",
+     "pos": "ZAG",
+     "ovr": 76
+    },
+    {
+     "num": 2,
+     "name": "Juan Pablo Ríos",
+     "pos": "LD",
+     "ovr": 75
+    },
+    {
+     "num": 6,
+     "name": "Lucas Almeida",
+     "pos": "LE",
+     "ovr": 72
+    },
+    {
+     "num": 96,
+     "name": "Luan Santos",
+     "pos": "LD",
+     "ovr": 73
+    },
+    {
+     "num": 8,
+     "name": "Andrés Villalba",
+     "pos": "VOL",
+     "ovr": 78
+    },
+    {
+     "num": 18,
+     "name": "Liam O’Connor",
+     "pos": "VOL",
+     "ovr": 73
+    },
+    {
+     "num": 14,
+     "name": "Mateo Suárez",
+     "pos": "VOL",
+     "ovr": 75
+    },
+    {
+     "num": 77,
+     "name": "Leonardo Pax",
+     "pos": "MEI",
+     "ovr": 75
+    },
+    {
+     "num": 10,
+     "name": "Pedro Henrique",
+     "pos": "MEI",
+     "ovr": 74
+    },
+    {
+     "num": 7,
+     "name": "Álvaro Gómez",
+     "pos": "MEI",
+     "ovr": 75
+    },
+    {
+     "num": 20,
+     "name": "Yuto Sakamoto",
+     "pos": "MEI",
+     "ovr": 72
+    },
+    {
+     "num": 11,
+     "name": "Matteo Ricci",
+     "pos": "CA",
+     "ovr": 75
+    },
+    {
+     "num": 17,
+     "name": "Sebastián Cruz",
+     "pos": "ATA",
+     "ovr": 78
+    },
+    {
+     "num": 19,
+     "name": "Noah Van Dijk",
+     "pos": "ATA",
+     "ovr": 79
+    },
+    {
+     "num": 23,
+     "name": "Miguel Ángel Torres",
+     "pos": "ATA",
+     "ovr": 72
+    },
+    {
+     "num": 99,
+     "name": "Pedro H. B.",
+     "pos": "ATA",
+     "ovr": 73
+    },
+    {
+     "num": 98,
+     "name": "Elias Kron",
+     "pos": "ATA",
+     "ovr": 73
+    }
+   ]
+  },
+  "OL": {
+   "coach": "Lionel Diaz",
+   "formation": "352",
+   "players": [
+    {
+     "num": 1,
+     "name": "Victor Hale",
+     "pos": "GOL",
+     "ovr": 87
+    },
+    {
+     "num": 12,
+     "name": "Enzo Markov",
+     "pos": "GOL",
+     "ovr": 82
+    },
+    {
+     "num": 22,
+     "name": "Rafael Kross",
+     "pos": "GOL",
+     "ovr": 84
+    },
+    {
+     "num": 2,
+     "name": "Valentin Rousseau",
+     "pos": "ZAG",
+     "ovr": 83
+    },
+    {
+     "num": 3,
+     "name": "Lucas Ferraz",
+     "pos": "ZAG",
+     "ovr": 84
+    },
+    {
+     "num": 4,
+     "name": "Bruno Steiner",
+     "pos": "ZAG",
+     "ovr": 83
+    },
+    {
+     "num": 13,
+     "name": "Ícaro Lopes",
+     "pos": "ZAG",
+     "ovr": 88
+    },
+    {
+     "num": 14,
+     "name": "Matteo Russo",
+     "pos": "ZAG",
+     "ovr": 86
+    },
+    {
+     "num": 5,
+     "name": "Renan Wolfe",
+     "pos": "LD",
+     "ovr": 81
+    },
+    {
+     "num": 6,
+     "name": "Caio Brandt",
+     "pos": "LE",
+     "ovr": 88
+    },
+    {
+     "num": 16,
+     "name": "Thiago Nilsen",
+     "pos": "LD",
+     "ovr": 81
+    },
+    {
+     "num": 21,
+     "name": "Renzo Vitale",
+     "pos": "LE",
+     "ovr": 81
+    },
+    {
+     "num": 8,
+     "name": "Hugo Valente",
+     "pos": "VOL",
+     "ovr": 82
+    },
+    {
+     "num": 15,
+     "name": "Allan Kovac",
+     "pos": "VOL",
+     "ovr": 88
+    },
+    {
+     "num": 7,
+     "name": "André Solaris",
+     "pos": "MC",
+     "ovr": 88
+    },
+    {
+     "num": 10,
+     "name": "Christian Danny",
+     "pos": "MEI",
+     "ovr": 91
+    },
+    {
+     "num": 17,
+     "name": "Felipe Orion",
+     "pos": "MC",
+     "ovr": 81
+    },
+    {
+     "num": 18,
+     "name": "Henrique Pacheco",
+     "pos": "MEI",
+     "ovr": 88
+    },
+    {
+     "num": 26,
+     "name": "Igor Petrov",
+     "pos": "MC",
+     "ovr": 85
+    },
+    {
+     "num": 11,
+     "name": "Ryan Black",
+     "pos": "PD",
+     "ovr": 88
+    },
+    {
+     "num": 19,
+     "name": "Vinícius Storm",
+     "pos": "PE",
+     "ovr": 87
+    },
+    {
+     "num": 27,
+     "name": "Matheus Lynx",
+     "pos": "PE",
+     "ovr": 87
+    },
+    {
+     "num": 9,
+     "name": "Gabriel Santos",
+     "pos": "CA",
+     "ovr": 90
+    },
+    {
+     "num": 23,
+     "name": "Miguel Razor",
+     "pos": "ATA",
+     "ovr": 87
+    },
+    {
+     "num": 28,
+     "name": "Trevor Adams",
+     "pos": "SA",
+     "ovr": 90
+    },
+    {
+     "num": 30,
+     "name": "Theo Falcon",
+     "pos": "ATA",
+     "ovr": 86
+    }
+   ]
+  },
+  "AT": {
+   "coach": "John Fernandez",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Oliver Grant",
+     "pos": "GOL",
+     "ovr": 84
+    },
+    {
+     "num": 12,
+     "name": "Mason Ridley",
+     "pos": "GOL",
+     "ovr": 84
+    },
+    {
+     "num": 23,
+     "name": "Eduardo Fawcett",
+     "pos": "GOL",
+     "ovr": 80
+    },
+    {
+     "num": 2,
+     "name": "Thomas Calder",
+     "pos": "ZAG",
+     "ovr": 84
+    },
+    {
+     "num": 4,
+     "name": "Wesley Norton",
+     "pos": "ZAG",
+     "ovr": 83
+    },
+    {
+     "num": 5,
+     "name": "Patrick O’Neill",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 14,
+     "name": "Logan Pierce",
+     "pos": "ZAG",
+     "ovr": 85
+    },
+    {
+     "num": 15,
+     "name": "Arthur Bellmont",
+     "pos": "ZAG",
+     "ovr": 86
+    },
+    {
+     "num": 25,
+     "name": "Kevin Stratford",
+     "pos": "ZAG",
+     "ovr": 85
+    },
+    {
+     "num": 26,
+     "name": "Alexander Petrov",
+     "pos": "ZAG",
+     "ovr": 82
+    },
+    {
+     "num": 22,
+     "name": "Ethan Moore",
+     "pos": "LD",
+     "ovr": 85
+    },
+    {
+     "num": 3,
+     "name": "Lucas Whitman",
+     "pos": "LE",
+     "ovr": 79
+    },
+    {
+     "num": 17,
+     "name": "Daniel Brooks",
+     "pos": "LD",
+     "ovr": 82
+    },
+    {
+     "num": 18,
+     "name": "Samuel Kensington",
+     "pos": "LE",
+     "ovr": 80
+    },
+    {
+     "num": 6,
+     "name": "Henry Wallace",
+     "pos": "VOL",
+     "ovr": 86
+    },
+    {
+     "num": 16,
+     "name": "Rafael Dunham",
+     "pos": "VOL",
+     "ovr": 80
+    },
+    {
+     "num": 28,
+     "name": "Victor Holloway",
+     "pos": "VOL",
+     "ovr": 83
+    },
+    {
+     "num": 8,
+     "name": "Noah Chambers",
+     "pos": "MC",
+     "ovr": 87
+    },
+    {
+     "num": 10,
+     "name": "Julian Crowley",
+     "pos": "MEI",
+     "ovr": 84
+    },
+    {
+     "num": 20,
+     "name": "Marco Sullivan",
+     "pos": "MC",
+     "ovr": 80
+    },
+    {
+     "num": 21,
+     "name": "Benjamin Hart",
+     "pos": "MC",
+     "ovr": 86
+    },
+    {
+     "num": 27,
+     "name": "Felipe Redford",
+     "pos": "MC",
+     "ovr": 82
+    },
+    {
+     "num": 7,
+     "name": "Callum Wright",
+     "pos": "PD",
+     "ovr": 79
+    },
+    {
+     "num": 11,
+     "name": "Diego Ashford",
+     "pos": "PE",
+     "ovr": 83
+    },
+    {
+     "num": 19,
+     "name": "Ryan Cole",
+     "pos": "PD",
+     "ovr": 86
+    },
+    {
+     "num": 24,
+     "name": "Matheus Lockwood",
+     "pos": "PE",
+     "ovr": 84
+    },
+    {
+     "num": 9,
+     "name": "Leo Cunningham",
+     "pos": "CA",
+     "ovr": 82
+    },
+    {
+     "num": 13,
+     "name": "Anthony Blake",
+     "pos": "ATA",
+     "ovr": 80
+    },
+    {
+     "num": 29,
+     "name": "Victor Rowen",
+     "pos": "SA",
+     "ovr": 83
+    },
+    {
+     "num": 30,
+     "name": "Nikos Papadopoulos",
+     "pos": "CA",
+     "ovr": 91
+    }
+   ]
+  },
+  "SN": {
+   "coach": "Orlando Hooder",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Lucas Pereira",
+     "pos": "GOL",
+     "ovr": 78
+    },
+    {
+     "num": 12,
+     "name": "Rafael Nogueira",
+     "pos": "GOL",
+     "ovr": 81
+    },
+    {
+     "num": 88,
+     "name": "Thomas Muller",
+     "pos": "LD",
+     "ovr": 79
+    },
+    {
+     "num": 2,
+     "name": "Igor Santos",
+     "pos": "LD",
+     "ovr": 77
+    },
+    {
+     "num": 6,
+     "name": "Matheus Rocha",
+     "pos": "LE",
+     "ovr": 79
+    },
+    {
+     "num": 3,
+     "name": "Diego Ribeiro",
+     "pos": "ZAG",
+     "ovr": 80
+    },
+    {
+     "num": 4,
+     "name": "Victor Teixeira",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 14,
+     "name": "Caio Fernandes",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 13,
+     "name": "Victor Almeida",
+     "pos": "ZAG",
+     "ovr": 82
+    },
+    {
+     "num": 16,
+     "name": "Ethan Williams",
+     "pos": "LE",
+     "ovr": 84
+    },
+    {
+     "num": 5,
+     "name": "Arthur Lima",
+     "pos": "VOL",
+     "ovr": 79
+    },
+    {
+     "num": 8,
+     "name": "Felipe Martins",
+     "pos": "MC",
+     "ovr": 80
+    },
+    {
+     "num": 18,
+     "name": "Gabriel Azevedo",
+     "pos": "MEI",
+     "ovr": 84
+    },
+    {
+     "num": 10,
+     "name": "Miguel Coral",
+     "pos": "MEI",
+     "ovr": 77
+    },
+    {
+     "num": 15,
+     "name": "Leonardo Barros",
+     "pos": "MC",
+     "ovr": 76
+    },
+    {
+     "num": 20,
+     "name": "Nicolas Freitas",
+     "pos": "MEI",
+     "ovr": 79
+    },
+    {
+     "num": 9,
+     "name": "Ramesh Naidu",
+     "pos": "CA",
+     "ovr": 82
+    },
+    {
+     "num": 11,
+     "name": "João Victor",
+     "pos": "PD",
+     "ovr": 80
+    },
+    {
+     "num": 7,
+     "name": "Thiago Moreira",
+     "pos": "PE",
+     "ovr": 80
+    },
+    {
+     "num": 17,
+     "name": "Kevin Oliveira",
+     "pos": "SA",
+     "ovr": 84
+    },
+    {
+     "num": 21,
+     "name": "Samuel Batista",
+     "pos": "ATA",
+     "ovr": 81
+    }
+   ]
+  },
+  "ST": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Marco Bianchi",
+     "pos": "GOL",
+     "ovr": 80
+    },
+    {
+     "num": 12,
+     "name": "Luis Hernández",
+     "pos": "GOL",
+     "ovr": 78
+    },
+    {
+     "num": 22,
+     "name": "Pavel Novak",
+     "pos": "GOL",
+     "ovr": 80
+    },
+    {
+     "num": 6,
+     "name": "Pierre Laurent",
+     "pos": "LE",
+     "ovr": 76
+    },
+    {
+     "num": 3,
+     "name": "Tomasz Kowalski",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 4,
+     "name": "Erik Svensson",
+     "pos": "ZAG",
+     "ovr": 81
+    },
+    {
+     "num": 14,
+     "name": "Milan Petrović",
+     "pos": "ZAG",
+     "ovr": 84
+    },
+    {
+     "num": 16,
+     "name": "Juan Ramírez",
+     "pos": "LE",
+     "ovr": 80
+    },
+    {
+     "num": 5,
+     "name": "Luka Marković",
+     "pos": "VOL",
+     "ovr": 76
+    },
+    {
+     "num": 8,
+     "name": "Oliver Thompson",
+     "pos": "MC",
+     "ovr": 84
+    },
+    {
+     "num": 18,
+     "name": "Andrés Castillo",
+     "pos": "MEI",
+     "ovr": 77
+    },
+    {
+     "num": 10,
+     "name": "Newpe Colson",
+     "pos": "MEI",
+     "ovr": 82
+    },
+    {
+     "num": 20,
+     "name": "Youssef El Amrani",
+     "pos": "MC",
+     "ovr": 83
+    },
+    {
+     "num": 9,
+     "name": "Pirok Gang",
+     "pos": "CA",
+     "ovr": 88
+    },
+    {
+     "num": 11,
+     "name": "Carlos Mendoza",
+     "pos": "PD",
+     "ovr": 80
+    },
+    {
+     "num": 7,
+     "name": "Jaden Walker",
+     "pos": "PE",
+     "ovr": 77
+    },
+    {
+     "num": 17,
+     "name": "Ahmed Hassan",
+     "pos": "SA",
+     "ovr": 79
+    },
+    {
+     "num": 19,
+     "name": "Kenji Tanaka",
+     "pos": "ATA",
+     "ovr": 76
+    },
+    {
+     "num": 21,
+     "name": "Diego Suárez",
+     "pos": "ATA",
+     "ovr": 83
+    }
+   ]
+  },
+  "PS": {
+   "coach": "Mendoça Francesco",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Lorenzo Bianchi",
+     "pos": "GOL",
+     "ovr": 82
+    },
+    {
+     "num": 2,
+     "name": "Thiago Rossi",
+     "pos": "LD",
+     "ovr": 81
+    },
+    {
+     "num": 3,
+     "name": "Diego Morales",
+     "pos": "ZAG",
+     "ovr": 80
+    },
+    {
+     "num": 4,
+     "name": "Lucas Alarcón",
+     "pos": "ZAG",
+     "ovr": 76
+    },
+    {
+     "num": 6,
+     "name": "Nicolás Vega",
+     "pos": "LE",
+     "ovr": 81
+    },
+    {
+     "num": 5,
+     "name": "Rafael Souza",
+     "pos": "VOL",
+     "ovr": 77
+    },
+    {
+     "num": 8,
+     "name": "Andrés Fuentes",
+     "pos": "MC",
+     "ovr": 83
+    },
+    {
+     "num": 10,
+     "name": "Damián Valverde",
+     "pos": "MEI",
+     "ovr": 81
+    },
+    {
+     "num": 7,
+     "name": "Thiago Montiel",
+     "pos": "PD",
+     "ovr": 74
+    },
+    {
+     "num": 99,
+     "name": "Rafe Gomes",
+     "pos": "CA",
+     "ovr": 83
+    },
+    {
+     "num": 11,
+     "name": "Mateo Silva",
+     "pos": "PE",
+     "ovr": 82
+    }
+   ]
+  },
+  "PA": {
+   "coach": "Osvaldo Nunes",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Antoine Mercier",
+     "pos": "GOL",
+     "ovr": 88
+    },
+    {
+     "num": 12,
+     "name": "Louis Charrier",
+     "pos": "GOL",
+     "ovr": 81
+    },
+    {
+     "num": 22,
+     "name": "Romain Lefort",
+     "pos": "GOL",
+     "ovr": 85
+    },
+    {
+     "num": 2,
+     "name": "Victor Hamon",
+     "pos": "LD",
+     "ovr": 83
+    },
+    {
+     "num": 6,
+     "name": "Théo Pasquier",
+     "pos": "LE",
+     "ovr": 78
+    },
+    {
+     "num": 3,
+     "name": "Florian Pichon",
+     "pos": "ZAG",
+     "ovr": 80
+    },
+    {
+     "num": 4,
+     "name": "Maxime Collet",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 14,
+     "name": "Bastien Roy",
+     "pos": "ZAG",
+     "ovr": 85
+    },
+    {
+     "num": 16,
+     "name": "Olivier Tessier",
+     "pos": "LD",
+     "ovr": 81
+    },
+    {
+     "num": 5,
+     "name": "Adrien Giraud",
+     "pos": "VOL",
+     "ovr": 81
+    },
+    {
+     "num": 8,
+     "name": "Simon Pelletier",
+     "pos": "MC",
+     "ovr": 85
+    },
+    {
+     "num": 18,
+     "name": "Lucas Perron",
+     "pos": "MEI",
+     "ovr": 80
+    },
+    {
+     "num": 10,
+     "name": "Nicolas Vasseur",
+     "pos": "MEI",
+     "ovr": 86
+    },
+    {
+     "num": 15,
+     "name": "Quentin Chevallier",
+     "pos": "MC",
+     "ovr": 85
+    },
+    {
+     "num": 20,
+     "name": "Julien Renaud",
+     "pos": "MEI",
+     "ovr": 79
+    },
+    {
+     "num": 9,
+     "name": "Mathieu Fournel",
+     "pos": "CA",
+     "ovr": 86
+    },
+    {
+     "num": 27,
+     "name": "Thiago Frost",
+     "pos": "PE",
+     "ovr": 89
+    },
+    {
+     "num": 11,
+     "name": "Hugo Lemaître",
+     "pos": "PD",
+     "ovr": 83
+    },
+    {
+     "num": 7,
+     "name": "Thomas Guillon",
+     "pos": "PE",
+     "ovr": 82
+    },
+    {
+     "num": 17,
+     "name": "Clément Barbier",
+     "pos": "SA",
+     "ovr": 84
+    },
+    {
+     "num": 19,
+     "name": "Arnaud Lacroix",
+     "pos": "ATA",
+     "ovr": 79
+    },
+    {
+     "num": 75,
+     "name": "Daniel Cross",
+     "pos": "ATA",
+     "ovr": 83
+    }
+   ]
+  },
+  "TH": {
+   "coach": "Alex Monne",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Lucas Bernard",
+     "pos": "GOL",
+     "ovr": 84
+    },
+    {
+     "num": 12,
+     "name": "Mathieu Dupont",
+     "pos": "GOL",
+     "ovr": 82
+    },
+    {
+     "num": 22,
+     "name": "Julien Morel",
+     "pos": "GOL",
+     "ovr": 77
+    },
+    {
+     "num": 2,
+     "name": "Antoine Lefèvre",
+     "pos": "LD",
+     "ovr": 74
+    },
+    {
+     "num": 6,
+     "name": "Théo Dubois",
+     "pos": "LE",
+     "ovr": 75
+    },
+    {
+     "num": 3,
+     "name": "Pierre Martin",
+     "pos": "ZAG",
+     "ovr": 77
+    },
+    {
+     "num": 4,
+     "name": "Nicolas Girard",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 14,
+     "name": "Maxime Laurent",
+     "pos": "ZAG",
+     "ovr": 77
+    },
+    {
+     "num": 16,
+     "name": "Louis Garnier",
+     "pos": "LD",
+     "ovr": 77
+    },
+    {
+     "num": 5,
+     "name": "Adrien Petit",
+     "pos": "VOL",
+     "ovr": 75
+    },
+    {
+     "num": 8,
+     "name": "Hugo Fontaine",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 18,
+     "name": "Bastien Roux",
+     "pos": "MEI",
+     "ovr": 75
+    },
+    {
+     "num": 10,
+     "name": "Clément Chevalier",
+     "pos": "MEI",
+     "ovr": 81
+    },
+    {
+     "num": 15,
+     "name": "Romain Pelletier",
+     "pos": "MC",
+     "ovr": 82
+    },
+    {
+     "num": 20,
+     "name": "Thomas Marchand",
+     "pos": "MEI",
+     "ovr": 82
+    },
+    {
+     "num": 9,
+     "name": "Mathieu Laurent",
+     "pos": "CA",
+     "ovr": 80
+    },
+    {
+     "num": 11,
+     "name": "Enzo Fournier",
+     "pos": "PD",
+     "ovr": 82
+    },
+    {
+     "num": 7,
+     "name": "Lucas Perrin",
+     "pos": "PE",
+     "ovr": 78
+    },
+    {
+     "num": 17,
+     "name": "Sébastien Moreau",
+     "pos": "SA",
+     "ovr": 78
+    },
+    {
+     "num": 19,
+     "name": "Arthur Renault",
+     "pos": "ATA",
+     "ovr": 76
+    },
+    {
+     "num": 21,
+     "name": "Kylian Robert",
+     "pos": "ATA",
+     "ovr": 75
+    }
+   ]
+  },
+  "RS": {
+   "coach": "Michael Anderson",
+   "formation": "433",
+   "players": [
+    {
+     "num": 30,
+     "name": "Juan Hud",
+     "pos": "GOL",
+     "ovr": 81
+    },
+    {
+     "num": 1,
+     "name": "Ethan Walker",
+     "pos": "GOL",
+     "ovr": 80
+    },
+    {
+     "num": 12,
+     "name": "Mason Carter",
+     "pos": "GOL",
+     "ovr": 83
+    },
+    {
+     "num": 2,
+     "name": "Tyler Johnson",
+     "pos": "LD",
+     "ovr": 84
+    },
+    {
+     "num": 3,
+     "name": "Brandon Cooper",
+     "pos": "ZAG",
+     "ovr": 86
+    },
+    {
+     "num": 22,
+     "name": "Junior Silas",
+     "pos": "ZAG",
+     "ovr": 84
+    },
+    {
+     "num": 6,
+     "name": "Ryan Foster",
+     "pos": "LE",
+     "ovr": 88
+    },
+    {
+     "num": 4,
+     "name": "Gabriel Nascimento",
+     "pos": "ZAG",
+     "ovr": 81
+    },
+    {
+     "num": 13,
+     "name": "Dylan Parker",
+     "pos": "ZAG",
+     "ovr": 83
+    },
+    {
+     "num": 15,
+     "name": "Austin Reed",
+     "pos": "LD",
+     "ovr": 86
+    },
+    {
+     "num": 18,
+     "name": "Caleb Morris",
+     "pos": "LE",
+     "ovr": 85
+    },
+    {
+     "num": 5,
+     "name": "Jackson Hayes",
+     "pos": "VOL",
+     "ovr": 79
+    },
+    {
+     "num": 8,
+     "name": "Owen Murphy",
+     "pos": "MC",
+     "ovr": 83
+    },
+    {
+     "num": 10,
+     "name": "Noah Bennett",
+     "pos": "MEI",
+     "ovr": 81
+    },
+    {
+     "num": 14,
+     "name": "Cameron Price",
+     "pos": "VOL",
+     "ovr": 85
+    },
+    {
+     "num": 16,
+     "name": "Wyatt Collins",
+     "pos": "MC",
+     "ovr": 88
+    },
+    {
+     "num": 21,
+     "name": "Gavin Russell",
+     "pos": "MEI",
+     "ovr": 84
+    },
+    {
+     "num": 7,
+     "name": "Chase Turner",
+     "pos": "PD",
+     "ovr": 87
+    },
+    {
+     "num": 9,
+     "name": "Aiden Sullivan",
+     "pos": "CA",
+     "ovr": 90
+    },
+    {
+     "num": 11,
+     "name": "Luke Harrison",
+     "pos": "PE",
+     "ovr": 83
+    },
+    {
+     "num": 17,
+     "name": "Colton Richardson",
+     "pos": "ATA",
+     "ovr": 81
+    },
+    {
+     "num": 19,
+     "name": "Blake Griffin",
+     "pos": "PD",
+     "ovr": 80
+    },
+    {
+     "num": 23,
+     "name": "Diego Duro",
+     "pos": "ATA",
+     "ovr": 79
+    }
+   ]
+  },
+  "GA": {
+   "coach": "Tiaguinho",
+   "formation": "442",
+   "players": [
+    {
+     "num": 1,
+     "name": "Enzo Gabriel",
+     "pos": "GOL",
+     "ovr": 78
+    },
+    {
+     "num": 39,
+     "name": "Nicolas",
+     "pos": "GOL",
+     "ovr": 78
+    },
+    {
+     "num": 98,
+     "name": "Mateo Rossi",
+     "pos": "GOL",
+     "ovr": 74
+    },
+    {
+     "num": 5,
+     "name": "Santiago",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 7,
+     "name": "Lucas",
+     "pos": "ZAG",
+     "ovr": 76
+    },
+    {
+     "num": 8,
+     "name": "Guilherme",
+     "pos": "LD",
+     "ovr": 75
+    },
+    {
+     "num": 9,
+     "name": "Tomás Benítez",
+     "pos": "LE",
+     "ovr": 72
+    },
+    {
+     "num": 10,
+     "name": "Leo Martins",
+     "pos": "LD",
+     "ovr": 74
+    },
+    {
+     "num": 11,
+     "name": "Caio",
+     "pos": "LE",
+     "ovr": 79
+    },
+    {
+     "num": 12,
+     "name": "Matheus",
+     "pos": "VOL",
+     "ovr": 76
+    },
+    {
+     "num": 13,
+     "name": "Felipe",
+     "pos": "VOL",
+     "ovr": 74
+    },
+    {
+     "num": 14,
+     "name": "Bernardo",
+     "pos": "MC",
+     "ovr": 76
+    },
+    {
+     "num": 15,
+     "name": "Oliver",
+     "pos": "MC",
+     "ovr": 77
+    },
+    {
+     "num": 16,
+     "name": "Rafael",
+     "pos": "MC",
+     "ovr": 78
+    },
+    {
+     "num": 17,
+     "name": "Vinícius",
+     "pos": "MEI",
+     "ovr": 72
+    },
+    {
+     "num": 18,
+     "name": "Thiago",
+     "pos": "MEI",
+     "ovr": 72
+    },
+    {
+     "num": 19,
+     "name": "Pedrinho",
+     "pos": "PE",
+     "ovr": 73
+    },
+    {
+     "num": 20,
+     "name": "Gabriel",
+     "pos": "PD",
+     "ovr": 77
+    },
+    {
+     "num": 21,
+     "name": "Diego",
+     "pos": "PE",
+     "ovr": 74
+    },
+    {
+     "num": 22,
+     "name": "Samuel",
+     "pos": "PD",
+     "ovr": 79
+    },
+    {
+     "num": 23,
+     "name": "Bruno",
+     "pos": "SA",
+     "ovr": 72
+    },
+    {
+     "num": 24,
+     "name": "Noah Smith",
+     "pos": "SA",
+     "ovr": 80
+    },
+    {
+     "num": 27,
+     "name": "Arthur Volkan",
+     "pos": "CA",
+     "ovr": 72
+    },
+    {
+     "num": 25,
+     "name": "Alif",
+     "pos": "CA",
+     "ovr": 75
+    },
+    {
+     "num": 26,
+     "name": "Lorenzo",
+     "pos": "CA",
+     "ovr": 78
+    }
+   ]
+  },
+  "KO": {
+   "coach": "Lorenzo Bianchi",
+   "formation": "442",
+   "players": [
+    {
+     "num": 1,
+     "name": "Adrian Volkov",
+     "pos": "GOL",
+     "ovr": 80
+    },
+    {
+     "num": 12,
+     "name": "Mateo Salazar",
+     "pos": "GOL",
+     "ovr": 76
+    },
+    {
+     "num": 22,
+     "name": "Liam Carter",
+     "pos": "GOL",
+     "ovr": 81
+    },
+    {
+     "num": 3,
+     "name": "Nikolai Petrov",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 4,
+     "name": "Dante Moretti",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 14,
+     "name": "Leon Hartmann",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 2,
+     "name": "Rafael Costa",
+     "pos": "LD",
+     "ovr": 80
+    },
+    {
+     "num": 13,
+     "name": "Milan Kovács",
+     "pos": "ZAG",
+     "ovr": 76
+    },
+    {
+     "num": 5,
+     "name": "Aleksander Ivanov",
+     "pos": "VOL",
+     "ovr": 75
+    },
+    {
+     "num": 8,
+     "name": "Thiago Mendes",
+     "pos": "MC",
+     "ovr": 73
+    },
+    {
+     "num": 18,
+     "name": "Luka Marinović",
+     "pos": "MEI",
+     "ovr": 75
+    },
+    {
+     "num": 20,
+     "name": "Daniel Ferreira",
+     "pos": "MC",
+     "ovr": 73
+    },
+    {
+     "num": 10,
+     "name": "Marco Bellini",
+     "pos": "MEI",
+     "ovr": 76
+    },
+    {
+     "num": 15,
+     "name": "Santiago Reyes",
+     "pos": "VOL",
+     "ovr": 75
+    },
+    {
+     "num": 17,
+     "name": "Artem Sokolov",
+     "pos": "MEI",
+     "ovr": 73
+    },
+    {
+     "num": 7,
+     "name": "Diego Vargas",
+     "pos": "PD",
+     "ovr": 76
+    },
+    {
+     "num": 11,
+     "name": "Alexander King",
+     "pos": "PE",
+     "ovr": 75
+    },
+    {
+     "num": 9,
+     "name": "Álvaro Moreno",
+     "pos": "CA",
+     "ovr": 78
+    },
+    {
+     "num": 19,
+     "name": "Victor Laurent",
+     "pos": "PD",
+     "ovr": 74
+    },
+    {
+     "num": 23,
+     "name": "Erik Johansson",
+     "pos": "CA",
+     "ovr": 79
+    },
+    {
+     "num": 24,
+     "name": "Nico Romano",
+     "pos": "SA",
+     "ovr": 77
+    }
+   ]
+  },
+  "LU": {
+   "coach": "Lucas Gomes Santos",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Matteo Ricci",
+     "pos": "GOL",
+     "ovr": 69
+    },
+    {
+     "num": 12,
+     "name": "Kraisorn Vichai",
+     "pos": "GOL",
+     "ovr": 68
+    },
+    {
+     "num": 23,
+     "name": "Nopphadon Rattan",
+     "pos": "GOL",
+     "ovr": 65
+    },
+    {
+     "num": 2,
+     "name": "Enzo Valente",
+     "pos": "LD",
+     "ovr": 65
+    },
+    {
+     "num": 3,
+     "name": "Nikola Petrovic",
+     "pos": "ZAG",
+     "ovr": 68
+    },
+    {
+     "num": 4,
+     "name": "Arthur Voss",
+     "pos": "ZAG",
+     "ovr": 69
+    },
+    {
+     "num": 5,
+     "name": "Saran Kietchai",
+     "pos": "ZAG",
+     "ovr": 68
+    },
+    {
+     "num": 13,
+     "name": "Narin Thawit",
+     "pos": "LE",
+     "ovr": 62
+    },
+    {
+     "num": 14,
+     "name": "Piyawat Sornchai",
+     "pos": "ZAG",
+     "ovr": 65
+    },
+    {
+     "num": 15,
+     "name": "Thanin Ravee",
+     "pos": "LD",
+     "ovr": 61
+    },
+    {
+     "num": 22,
+     "name": "Gabriel Montenegro",
+     "pos": "LE",
+     "ovr": 67
+    },
+    {
+     "num": 6,
+     "name": "Chaiwat Rithan",
+     "pos": "VOL",
+     "ovr": 65
+    },
+    {
+     "num": 8,
+     "name": "Samuel Kross",
+     "pos": "MC",
+     "ovr": 86
+    },
+    {
+     "num": 10,
+     "name": "Carlito Pinguini",
+     "pos": "MEI",
+     "ovr": 65
+    },
+    {
+     "num": 16,
+     "name": "Diego Salvatore",
+     "pos": "VOL",
+     "ovr": 66
+    },
+    {
+     "num": 17,
+     "name": "Pakin Suthon",
+     "pos": "MC",
+     "ovr": 65
+    },
+    {
+     "num": 18,
+     "name": "Jirawat Kalen",
+     "pos": "MEI",
+     "ovr": 63
+    },
+    {
+     "num": 20,
+     "name": "Teerapol Nawin",
+     "pos": "MC",
+     "ovr": 62
+    },
+    {
+     "num": 7,
+     "name": "Aran Kittipong",
+     "pos": "PD",
+     "ovr": 65
+    },
+    {
+     "num": 9,
+     "name": "Suthin Varek",
+     "pos": "CA",
+     "ovr": 65
+    },
+    {
+     "num": 11,
+     "name": "Dutas",
+     "pos": "PE",
+     "ovr": 68
+    },
+    {
+     "num": 19,
+     "name": "Niran Chayut",
+     "pos": "SA",
+     "ovr": 63
+    },
+    {
+     "num": 21,
+     "name": "Rafael Nakamura",
+     "pos": "PD",
+     "ovr": 68
+    },
+    {
+     "num": 24,
+     "name": "Wichan Tawan",
+     "pos": "PE",
+     "ovr": 67
+    },
+    {
+     "num": 25,
+     "name": "Lucas Ferreyra",
+     "pos": "CA",
+     "ovr": 67
+    },
+    {
+     "num": 26,
+     "name": "Ravit Chanon",
+     "pos": "ATA",
+     "ovr": 65
+    }
+   ]
+  },
+  "JV": {
+   "coach": "Márcio Gomes",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Rafael Monteiro",
+     "pos": "GOL",
+     "ovr": 76
+    },
+    {
+     "num": 12,
+     "name": "Matheus Barreto",
+     "pos": "GOL",
+     "ovr": 74
+    },
+    {
+     "num": 2,
+     "name": "Henrique Duarte",
+     "pos": "LD",
+     "ovr": 73
+    },
+    {
+     "num": 4,
+     "name": "João Pedro Martins",
+     "pos": "ZAG",
+     "ovr": 72
+    },
+    {
+     "num": 14,
+     "name": "Héctor Valenzuela",
+     "pos": "ZAG",
+     "ovr": 76
+    },
+    {
+     "num": 15,
+     "name": "Bruno Tavares",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 13,
+     "name": "Ruan Carvalho",
+     "pos": "LD",
+     "ovr": 72
+    },
+    {
+     "num": 6,
+     "name": "Pedro Henrique Alves",
+     "pos": "LE",
+     "ovr": 78
+    },
+    {
+     "num": 16,
+     "name": "Leandro Moreira",
+     "pos": "LE",
+     "ovr": 72
+    },
+    {
+     "num": 5,
+     "name": "Gustavo Ribeiro",
+     "pos": "VOL",
+     "ovr": 79
+    },
+    {
+     "num": 17,
+     "name": "Arthur Mendes",
+     "pos": "VOL",
+     "ovr": 74
+    },
+    {
+     "num": 8,
+     "name": "Felipe Rocha",
+     "pos": "MC",
+     "ovr": 79
+    },
+    {
+     "num": 19,
+     "name": "Diego Martins",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 20,
+     "name": "André Luiz",
+     "pos": "MC",
+     "ovr": 72
+    },
+    {
+     "num": 10,
+     "name": "Enzo Ferreira",
+     "pos": "MEI",
+     "ovr": 73
+    },
+    {
+     "num": 21,
+     "name": "Rafael Soares",
+     "pos": "MEI",
+     "ovr": 72
+    },
+    {
+     "num": 23,
+     "name": "Thiago Barros",
+     "pos": "MEI",
+     "ovr": 73
+    },
+    {
+     "num": 7,
+     "name": "Vinícius Moraes",
+     "pos": "PD",
+     "ovr": 73
+    },
+    {
+     "num": 11,
+     "name": "Samuel Costa",
+     "pos": "PE",
+     "ovr": 78
+    },
+    {
+     "num": 24,
+     "name": "João Vitor",
+     "pos": "PD",
+     "ovr": 74
+    },
+    {
+     "num": 25,
+     "name": "Wesley Santos",
+     "pos": "SA",
+     "ovr": 75
+    },
+    {
+     "num": 9,
+     "name": "Luan Oliveira",
+     "pos": "CA",
+     "ovr": 77
+    },
+    {
+     "num": 26,
+     "name": "Marcos Gabriel",
+     "pos": "CA",
+     "ovr": 73
+    }
+   ]
+  },
+  "KH": {
+   "coach": "Carlos Andrade",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Matheus Cedeño",
+     "pos": "GOL",
+     "ovr": 77
+    },
+    {
+     "num": 12,
+     "name": "João Viteri",
+     "pos": "GOL",
+     "ovr": 81
+    },
+    {
+     "num": 2,
+     "name": "Lucas Andrade",
+     "pos": "LD",
+     "ovr": 78
+    },
+    {
+     "num": 3,
+     "name": "Gabriel Caicedo",
+     "pos": "ZAG",
+     "ovr": 80
+    },
+    {
+     "num": 6,
+     "name": "Bruno Zambrano",
+     "pos": "LE",
+     "ovr": 81
+    },
+    {
+     "num": 13,
+     "name": "Felipe Carvalho",
+     "pos": "ZAG",
+     "ovr": 82
+    },
+    {
+     "num": 14,
+     "name": "Martín Aguirre",
+     "pos": "LD",
+     "ovr": 79
+    },
+    {
+     "num": 5,
+     "name": "Pedro Almeida",
+     "pos": "VOL",
+     "ovr": 77
+    },
+    {
+     "num": 16,
+     "name": "André Castillo",
+     "pos": "VOL",
+     "ovr": 76
+    },
+    {
+     "num": 8,
+     "name": "Enzo Quiñónez",
+     "pos": "MC",
+     "ovr": 80
+    },
+    {
+     "num": 15,
+     "name": "Caio Salazar",
+     "pos": "MC",
+     "ovr": 77
+    },
+    {
+     "num": 18,
+     "name": "Bruno Torres",
+     "pos": "MC",
+     "ovr": 78
+    },
+    {
+     "num": 10,
+     "name": "Miguel Ferreira",
+     "pos": "MEI",
+     "ovr": 77
+    },
+    {
+     "num": 17,
+     "name": "Vinícius Paredes",
+     "pos": "MEI",
+     "ovr": 79
+    },
+    {
+     "num": 20,
+     "name": "Kevin Obando",
+     "pos": "MEI",
+     "ovr": 81
+    },
+    {
+     "num": 7,
+     "name": "João Arboleda",
+     "pos": "PD",
+     "ovr": 77
+    },
+    {
+     "num": 11,
+     "name": "Lucas Mendoza",
+     "pos": "PE",
+     "ovr": 74
+    },
+    {
+     "num": 9,
+     "name": "Bryan Caicedo",
+     "pos": "CA",
+     "ovr": 77
+    },
+    {
+     "num": 19,
+     "name": "Rafael Oliveira",
+     "pos": "SA",
+     "ovr": 76
+    },
+    {
+     "num": 23,
+     "name": "Davi Guerrero",
+     "pos": "ATA",
+     "ovr": 74
+    },
+    {
+     "num": 22,
+     "name": "Rafael Nogueira",
+     "pos": "GOL",
+     "ovr": 77
+    },
+    {
+     "num": 4,
+     "name": "Thiago Moreira",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 21,
+     "name": "Gabriel Santos",
+     "pos": "ATA",
+     "ovr": 74
+    }
+   ]
+  },
+  "IC": {
+   "coach": "Kojo Asante",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Amani Koffi",
+     "pos": "GOL",
+     "ovr": 81
+    },
+    {
+     "num": 12,
+     "name": "Salif Ouattara",
+     "pos": "GOL",
+     "ovr": 76
+    },
+    {
+     "num": 2,
+     "name": "Kwame Mensah",
+     "pos": "LD",
+     "ovr": 81
+    },
+    {
+     "num": 3,
+     "name": "Tendai Moyo",
+     "pos": "ZAG",
+     "ovr": 81
+    },
+    {
+     "num": 4,
+     "name": "Bakari Diop",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 6,
+     "name": "Thabo Ndlovu",
+     "pos": "LE",
+     "ovr": 80
+    },
+    {
+     "num": 14,
+     "name": "Nuru Kabila",
+     "pos": "ZAG",
+     "ovr": 75
+    },
+    {
+     "num": 16,
+     "name": "Youssouf Diallo",
+     "pos": "LE",
+     "ovr": 79
+    },
+    {
+     "num": 5,
+     "name": "Gabriel Bernardt",
+     "pos": "VOL",
+     "ovr": 73
+    },
+    {
+     "num": 17,
+     "name": "Jean Kalombo",
+     "pos": "VOL",
+     "ovr": 79
+    },
+    {
+     "num": 8,
+     "name": "Elvis Okoye",
+     "pos": "MC",
+     "ovr": 79
+    },
+    {
+     "num": 15,
+     "name": "Samir Bamba",
+     "pos": "MC",
+     "ovr": 78
+    },
+    {
+     "num": 10,
+     "name": "Mandla Dlamini",
+     "pos": "MEI",
+     "ovr": 83
+    },
+    {
+     "num": 11,
+     "name": "Keyta Watanable",
+     "pos": "PE",
+     "ovr": 77
+    },
+    {
+     "num": 9,
+     "name": "Kelechi Adeyemi",
+     "pos": "CA",
+     "ovr": 82
+    },
+    {
+     "num": 7,
+     "name": "Aziz Mahamat",
+     "pos": "PD",
+     "ovr": 78
+    },
+    {
+     "num": 19,
+     "name": "Malik Sissoko",
+     "pos": "ATA",
+     "ovr": 77
+    },
+    {
+     "num": 21,
+     "name": "Hassan Aboubakar",
+     "pos": "ATA",
+     "ovr": 78
+    }
+   ]
+  },
+  "BD": {
+   "coach": "Jürgen Klose",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Lukas von Berg",
+     "pos": "GOL",
+     "ovr": 74
+    },
+    {
+     "num": 12,
+     "name": "Murilo Santos",
+     "pos": "GOL",
+     "ovr": 69
+    },
+    {
+     "num": 22,
+     "name": "Callum Sterling",
+     "pos": "GOL",
+     "ovr": 67
+    },
+    {
+     "num": 3,
+     "name": "Maximilian Richter",
+     "pos": "ZAG",
+     "ovr": 67
+    },
+    {
+     "num": 4,
+     "name": "Gabriel Magno",
+     "pos": "ZAG",
+     "ovr": 68
+    },
+    {
+     "num": 14,
+     "name": "Harrison Vance",
+     "pos": "ZAG",
+     "ovr": 71
+    },
+    {
+     "num": 15,
+     "name": "Klaus Weiss",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 2,
+     "name": "Thiago Silva-Mendes",
+     "pos": "LD",
+     "ovr": 70
+    },
+    {
+     "num": 13,
+     "name": "Felix Hoffmann",
+     "pos": "LD",
+     "ovr": 70
+    },
+    {
+     "num": 6,
+     "name": "Kieran O'Connor",
+     "pos": "LE",
+     "ovr": 70
+    },
+    {
+     "num": 16,
+     "name": "Caio Vinícius",
+     "pos": "LE",
+     "ovr": 70
+    },
+    {
+     "num": 5,
+     "name": "Torben Lindner",
+     "pos": "VOL",
+     "ovr": 68
+    },
+    {
+     "num": 17,
+     "name": "Declan Finch",
+     "pos": "VOL",
+     "ovr": 71
+    },
+    {
+     "num": 18,
+     "name": "Sebastian Kroll",
+     "pos": "MC",
+     "ovr": 66
+    },
+    {
+     "num": 20,
+     "name": "Archie Ramsey",
+     "pos": "MC",
+     "ovr": 72
+    },
+    {
+     "num": 10,
+     "name": "Matheus Andrade",
+     "pos": "MEI",
+     "ovr": 69
+    },
+    {
+     "num": 21,
+     "name": "Fabian Gruber",
+     "pos": "MEI",
+     "ovr": 68
+    },
+    {
+     "num": 19,
+     "name": "Yuri Ferreira",
+     "pos": "PE",
+     "ovr": 65
+    },
+    {
+     "num": 7,
+     "name": "Ethan Walker",
+     "pos": "PD",
+     "ovr": 73
+    },
+    {
+     "num": 23,
+     "name": "Benedikt Vogel",
+     "pos": "PD",
+     "ovr": 72
+    },
+    {
+     "num": 25,
+     "name": "Jasper Thorne",
+     "pos": "SA",
+     "ovr": 72
+    },
+    {
+     "num": 9,
+     "name": "Henrik Brandt",
+     "pos": "CA",
+     "ovr": 73
+    },
+    {
+     "num": 27,
+     "name": "Callum Hughes",
+     "pos": "CA",
+     "ovr": 73
+    }
+   ]
+  },
+  "KB": {
+   "coach": "Gregg Callaghan",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Ethan Brooks",
+     "pos": "GOL",
+     "ovr": 64
+    },
+    {
+     "num": 12,
+     "name": "Matheus Cavalcante",
+     "pos": "GOL",
+     "ovr": 67
+    },
+    {
+     "num": 22,
+     "name": "Dylan Mitchell",
+     "pos": "GOL",
+     "ovr": 64
+    },
+    {
+     "num": 3,
+     "name": "Cameron Miller",
+     "pos": "ZAG",
+     "ovr": 62
+    },
+    {
+     "num": 4,
+     "name": "Rodrigo Silveira",
+     "pos": "ZAG",
+     "ovr": 65
+    },
+    {
+     "num": 14,
+     "name": "Ethan Cole",
+     "pos": "ZAG",
+     "ovr": 68
+    },
+    {
+     "num": 15,
+     "name": "Gabriel Novaes",
+     "pos": "ZAG",
+     "ovr": 70
+    },
+    {
+     "num": 13,
+     "name": "Austin Hayes",
+     "pos": "LD",
+     "ovr": 64
+    },
+    {
+     "num": 6,
+     "name": "Jackson Reed",
+     "pos": "LE",
+     "ovr": 67
+    },
+    {
+     "num": 16,
+     "name": "Lucas Prado",
+     "pos": "LE",
+     "ovr": 62
+    },
+    {
+     "num": 5,
+     "name": "Carter Bennett",
+     "pos": "VOL",
+     "ovr": 62
+    },
+    {
+     "num": 17,
+     "name": "Thiago Alcântara-Mendes",
+     "pos": "VOL",
+     "ovr": 63
+    },
+    {
+     "num": 8,
+     "name": "Renan Cordeiro",
+     "pos": "MC",
+     "ovr": 64
+    },
+    {
+     "num": 18,
+     "name": "Logan O'Connor",
+     "pos": "MC",
+     "ovr": 63
+    },
+    {
+     "num": 20,
+     "name": "Murilo Barbosa",
+     "pos": "MC",
+     "ovr": 66
+    },
+    {
+     "num": 10,
+     "name": "Cole Harrison",
+     "pos": "MEI",
+     "ovr": 71
+    },
+    {
+     "num": 19,
+     "name": "Lucas Rocha",
+     "pos": "PE",
+     "ovr": 65
+    },
+    {
+     "num": 7,
+     "name": "Brandon Chase",
+     "pos": "PD",
+     "ovr": 67
+    },
+    {
+     "num": 24,
+     "name": "Arthur Barbosa",
+     "pos": "SA",
+     "ovr": 64
+    },
+    {
+     "num": 9,
+     "name": "Ryan Foster",
+     "pos": "CA",
+     "ovr": 69
+    },
+    {
+     "num": 2,
+     "name": "Caio Vinícius",
+     "pos": "LD",
+     "ovr": 62
+    },
+    {
+     "num": 11,
+     "name": "Matheus Andrade",
+     "pos": "MEI",
+     "ovr": 62
+    },
+    {
+     "num": 21,
+     "name": "Yuri Ferreira",
+     "pos": "PE",
+     "ovr": 64
+    }
+   ]
+  },
+  "LS": {
+   "coach": "Zheng Zhi",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Wang Dalei",
+     "pos": "GOL",
+     "ovr": 68
+    },
+    {
+     "num": 12,
+     "name": "Yan Junling",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 22,
+     "name": "Chen Wei",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 2,
+     "name": "Zhang Linpeng",
+     "pos": "ZAG",
+     "ovr": 67
+    },
+    {
+     "num": 3,
+     "name": "Jiang Guangtai",
+     "pos": "ZAG",
+     "ovr": 70
+    },
+    {
+     "num": 4,
+     "name": "Zhu Chenjie",
+     "pos": "ZAG",
+     "ovr": 71
+    },
+    {
+     "num": 13,
+     "name": "Gao Zhunyi",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 14,
+     "name": "Zhou Dingyang",
+     "pos": "ZAG",
+     "ovr": 76
+    },
+    {
+     "num": 24,
+     "name": "Jiang Shenglong",
+     "pos": "ZAG",
+     "ovr": 71
+    },
+    {
+     "num": 5,
+     "name": "Deng Hanwen",
+     "pos": "LD",
+     "ovr": 72
+    },
+    {
+     "num": 6,
+     "name": "Li Lei",
+     "pos": "LE",
+     "ovr": 73
+    },
+    {
+     "num": 16,
+     "name": "Wang Shenchao",
+     "pos": "LD",
+     "ovr": 73
+    },
+    {
+     "num": 21,
+     "name": "Liu Yang",
+     "pos": "LE",
+     "ovr": 70
+    },
+    {
+     "num": 8,
+     "name": "Wu Xi",
+     "pos": "VOL",
+     "ovr": 74
+    },
+    {
+     "num": 15,
+     "name": "Xu Xin",
+     "pos": "VOL",
+     "ovr": 67
+    },
+    {
+     "num": 25,
+     "name": "Wang Shangyuan",
+     "pos": "VOL",
+     "ovr": 68
+    },
+    {
+     "num": 29,
+     "name": "Li Yuanyi",
+     "pos": "VOL",
+     "ovr": 74
+    },
+    {
+     "num": 7,
+     "name": "Chen Tian",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 10,
+     "name": "Zhang Xizhe",
+     "pos": "MEI",
+     "ovr": 71
+    },
+    {
+     "num": 17,
+     "name": "Xie Pengfei",
+     "pos": "MC",
+     "ovr": 76
+    },
+    {
+     "num": 18,
+     "name": "Dai Wai Tsun",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 26,
+     "name": "Gao Tianyi",
+     "pos": "MEI",
+     "ovr": 69
+    },
+    {
+     "num": 11,
+     "name": "Wei Shihao",
+     "pos": "PD",
+     "ovr": 75
+    },
+    {
+     "num": 19,
+     "name": "Lin Liangming",
+     "pos": "PE",
+     "ovr": 71
+    },
+    {
+     "num": 20,
+     "name": "Liu Binbin",
+     "pos": "PD",
+     "ovr": 68
+    },
+    {
+     "num": 27,
+     "name": "Chen Pu",
+     "pos": "PE",
+     "ovr": 75
+    },
+    {
+     "num": 31,
+     "name": "Fang Hao",
+     "pos": "PD",
+     "ovr": 67
+    },
+    {
+     "num": 9,
+     "name": "Zhang Yuning",
+     "pos": "CA",
+     "ovr": 75
+    },
+    {
+     "num": 23,
+     "name": "Tan Long",
+     "pos": "ATA",
+     "ovr": 74
+    },
+    {
+     "num": 28,
+     "name": "Xie Weijun",
+     "pos": "SA",
+     "ovr": 73
+    },
+    {
+     "num": 30,
+     "name": "Yang Xu",
+     "pos": "ATA",
+     "ovr": 72
+    },
+    {
+     "num": 32,
+     "name": "Guo Tianyu",
+     "pos": "ATA",
+     "ovr": 74
+    }
+   ]
+  },
+  "LB": {
+   "coach": "Alejandro Ruiz",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Lorenzo Montenegro",
+     "pos": "GOL",
+     "ovr": 77
+    },
+    {
+     "num": 2,
+     "name": "Rafael Cordeiro",
+     "pos": "LD",
+     "ovr": 76
+    },
+    {
+     "num": 3,
+     "name": "Viktor Salazar",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 4,
+     "name": "Enzo Bastos",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 6,
+     "name": "Miguel Valente",
+     "pos": "LE",
+     "ovr": 81
+    },
+    {
+     "num": 5,
+     "name": "Diego Alcázar",
+     "pos": "VOL",
+     "ovr": 76
+    },
+    {
+     "num": 8,
+     "name": "Caio Montenegro",
+     "pos": "MC",
+     "ovr": 80
+    },
+    {
+     "num": 10,
+     "name": "Nicolás Ferraz",
+     "pos": "MEI",
+     "ovr": 78
+    },
+    {
+     "num": 7,
+     "name": "Adrián Velasco",
+     "pos": "PD",
+     "ovr": 75
+    },
+    {
+     "num": 9,
+     "name": "Thiago Monteiro",
+     "pos": "CA",
+     "ovr": 81
+    },
+    {
+     "num": 11,
+     "name": "Gabriel Navarro",
+     "pos": "PE",
+     "ovr": 76
+    }
+   ]
+  },
+  "RB": {
+   "coach": "Raúl Espinoza",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Guillermo Salazar",
+     "pos": "GOL",
+     "ovr": 80
+    },
+    {
+     "num": 2,
+     "name": "Javier Montoya",
+     "pos": "LD",
+     "ovr": 78
+    },
+    {
+     "num": 3,
+     "name": "Emiliano Vargas",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 4,
+     "name": "Bruno Castellanos",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 6,
+     "name": "Ricardo Navarro",
+     "pos": "LE",
+     "ovr": 77
+    },
+    {
+     "num": 5,
+     "name": "Nicolás Valverde",
+     "pos": "VOL",
+     "ovr": 79
+    },
+    {
+     "num": 8,
+     "name": "Carlos Zamora",
+     "pos": "MC",
+     "ovr": 78
+    },
+    {
+     "num": 10,
+     "name": "Alejandro Fuentes",
+     "pos": "MEI",
+     "ovr": 82
+    },
+    {
+     "num": 7,
+     "name": "Diego Marín",
+     "pos": "PD",
+     "ovr": 77
+    },
+    {
+     "num": 9,
+     "name": "Santiago Herrera",
+     "pos": "CA",
+     "ovr": 80
+    },
+    {
+     "num": 11,
+     "name": "José Pepe Morales",
+     "pos": "PE",
+     "ovr": 78
+    }
+   ]
+  },
+  "RG": {
+   "coach": "Victor Lobos",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Lucas Vance",
+     "pos": "GOL",
+     "ovr": 78
+    },
+    {
+     "num": 12,
+     "name": "Gabriel Ramos",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 2,
+     "name": "Benjamin Hayes",
+     "pos": "LD",
+     "ovr": 78
+    },
+    {
+     "num": 6,
+     "name": "Enzo Rossi",
+     "pos": "LE",
+     "ovr": 77
+    },
+    {
+     "num": 3,
+     "name": "Rodrigo Torres",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 4,
+     "name": "Marcus Sterling",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 14,
+     "name": "Felipe Navarro",
+     "pos": "ZAG",
+     "ovr": 75
+    },
+    {
+     "num": 16,
+     "name": "Thiago Brooks",
+     "pos": "LE",
+     "ovr": 74
+    },
+    {
+     "num": 13,
+     "name": "Diego Delgado",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 15,
+     "name": "Andrej Petrovic",
+     "pos": "LD",
+     "ovr": 73
+    },
+    {
+     "num": 5,
+     "name": "Carlos Eduardo Ferreira",
+     "pos": "VOL",
+     "ovr": 77
+    },
+    {
+     "num": 8,
+     "name": "Samuel Reed",
+     "pos": "MC",
+     "ovr": 77
+    },
+    {
+     "num": 10,
+     "name": "Javier Morales",
+     "pos": "MEI",
+     "ovr": 81
+    },
+    {
+     "num": 17,
+     "name": "Adrian Cole",
+     "pos": "VOL",
+     "ovr": 74
+    },
+    {
+     "num": 18,
+     "name": "Bruno Fontes",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 20,
+     "name": "Matías Romero",
+     "pos": "VOL",
+     "ovr": 73
+    },
+    {
+     "num": 21,
+     "name": "Victor Hugo Martins",
+     "pos": "MC",
+     "ovr": 75
+    },
+    {
+     "num": 7,
+     "name": "Julian Vance",
+     "pos": "PD",
+     "ovr": 77
+    },
+    {
+     "num": 9,
+     "name": "Gonzalo Ibáñez",
+     "pos": "CA",
+     "ovr": 80
+    },
+    {
+     "num": 11,
+     "name": "Kevin Duprès",
+     "pos": "PE",
+     "ovr": 76
+    },
+    {
+     "num": 19,
+     "name": "David Lawson",
+     "pos": "CA",
+     "ovr": 76
+    },
+    {
+     "num": 23,
+     "name": "Thiago Lima",
+     "pos": "PD",
+     "ovr": 74
+    },
+    {
+     "num": 25,
+     "name": "Sebastiano Riva",
+     "pos": "CA",
+     "ovr": 73
+    }
+   ]
+  },
+  "AU": {
+   "coach": "Suresh Iyer",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Manoj Kumar",
+     "pos": "GOL",
+     "ovr": 77
+    },
+    {
+     "num": 12,
+     "name": "Sanjay Nair",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 23,
+     "name": "Rakesh Menon",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 2,
+     "name": "Ajith Rajan",
+     "pos": "LD",
+     "ovr": 75
+    },
+    {
+     "num": 3,
+     "name": "Naveen Prasad",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 4,
+     "name": "Ganesh Pillai",
+     "pos": "ZAG",
+     "ovr": 75
+    },
+    {
+     "num": 13,
+     "name": "Vinod Krishnan",
+     "pos": "LE",
+     "ovr": 74
+    },
+    {
+     "num": 5,
+     "name": "Dileep Nambiar",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 14,
+     "name": "Mahendra Rao",
+     "pos": "ZAG",
+     "ovr": 72
+    },
+    {
+     "num": 15,
+     "name": "Ashok Babu",
+     "pos": "LD",
+     "ovr": 72
+    },
+    {
+     "num": 22,
+     "name": "Prakash Das",
+     "pos": "LE",
+     "ovr": 71
+    },
+    {
+     "num": 6,
+     "name": "Rajesh Menon",
+     "pos": "VOL",
+     "ovr": 75
+    },
+    {
+     "num": 8,
+     "name": "Deepak Joshi",
+     "pos": "MC",
+     "ovr": 78
+    },
+    {
+     "num": 10,
+     "name": "Santosh Reddy",
+     "pos": "MEI",
+     "ovr": 82
+    },
+    {
+     "num": 16,
+     "name": "Mohan Lal",
+     "pos": "VOL",
+     "ovr": 74
+    },
+    {
+     "num": 17,
+     "name": "Ravi Shankar",
+     "pos": "MC",
+     "ovr": 76
+    },
+    {
+     "num": 18,
+     "name": "Kiran Bhat",
+     "pos": "MEI",
+     "ovr": 75
+    },
+    {
+     "num": 20,
+     "name": "Vijay Shetty",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 7,
+     "name": "Anand Rao",
+     "pos": "PD",
+     "ovr": 80
+    },
+    {
+     "num": 11,
+     "name": "Pradeep Kumar",
+     "pos": "PE",
+     "ovr": 78
+    },
+    {
+     "num": 19,
+     "name": "Sunil Menon",
+     "pos": "SA",
+     "ovr": 79
+    },
+    {
+     "num": 21,
+     "name": "Harish Rao",
+     "pos": "PD",
+     "ovr": 75
+    },
+    {
+     "num": 24,
+     "name": "Murali Nair",
+     "pos": "PE",
+     "ovr": 74
+    },
+    {
+     "num": 25,
+     "name": "Santhosh Babu",
+     "pos": "CA",
+     "ovr": 77
+    },
+    {
+     "num": 26,
+     "name": "Gopal Krishnan",
+     "pos": "ATA",
+     "ovr": 74
+    }
+   ]
+  },
+  "AS": {
+   "coach": "Alejandro Ferrer",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Gabriel Montaro",
+     "pos": "GOL",
+     "ovr": 76
+    },
+    {
+     "num": 12,
+     "name": "Nikolas Vieri",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 22,
+     "name": "Rafael Dorne",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 5,
+     "name": "Lucas Ramires",
+     "pos": "LD",
+     "ovr": 74
+    },
+    {
+     "num": 6,
+     "name": "Matteo Silva",
+     "pos": "LE",
+     "ovr": 74
+    },
+    {
+     "num": 2,
+     "name": "Lorenzo Bastien",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 4,
+     "name": "Enrico Salvat",
+     "pos": "ZAG",
+     "ovr": 75
+    },
+    {
+     "num": 3,
+     "name": "Diego Navarro",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 13,
+     "name": "Caetano Moura",
+     "pos": "ZAG",
+     "ovr": 72
+    },
+    {
+     "num": 14,
+     "name": "Ivan Dragovic",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 24,
+     "name": "Thiago Ventura",
+     "pos": "ZAG",
+     "ovr": 71
+    },
+    {
+     "num": 16,
+     "name": "Adrian Costa",
+     "pos": "LD",
+     "ovr": 72
+    },
+    {
+     "num": 21,
+     "name": "Bruno Castell",
+     "pos": "LE",
+     "ovr": 71
+    },
+    {
+     "num": 8,
+     "name": "Dante Valeri",
+     "pos": "VOL",
+     "ovr": 78
+    },
+    {
+     "num": 7,
+     "name": "Nicolas Ferran",
+     "pos": "MC",
+     "ovr": 76
+    },
+    {
+     "num": 10,
+     "name": "Lorenzo Kaiser",
+     "pos": "MEI",
+     "ovr": 80
+    },
+    {
+     "num": 15,
+     "name": "Victor Soren",
+     "pos": "VOL",
+     "ovr": 74
+    },
+    {
+     "num": 25,
+     "name": "Gael Montreux",
+     "pos": "VOL",
+     "ovr": 72
+    },
+    {
+     "num": 17,
+     "name": "Rafael Solari",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 18,
+     "name": "Enzo Valmont",
+     "pos": "MC",
+     "ovr": 73
+    },
+    {
+     "num": 11,
+     "name": "Kai Ventura",
+     "pos": "PD",
+     "ovr": 76
+    },
+    {
+     "num": 9,
+     "name": "Valentino Cruz",
+     "pos": "CA",
+     "ovr": 81
+    },
+    {
+     "num": 19,
+     "name": "Thiago Raven",
+     "pos": "PE",
+     "ovr": 75
+    },
+    {
+     "num": 20,
+     "name": "Adrian Falk",
+     "pos": "PD",
+     "ovr": 73
+    },
+    {
+     "num": 27,
+     "name": "Gabriel Voss",
+     "pos": "PE",
+     "ovr": 72
+    },
+    {
+     "num": 23,
+     "name": "Santiago Rivas",
+     "pos": "ATA",
+     "ovr": 74
+    },
+    {
+     "num": 28,
+     "name": "Leon Ardent",
+     "pos": "SA",
+     "ovr": 73
+    },
+    {
+     "num": 30,
+     "name": "Miguel Santoro",
+     "pos": "ATA",
+     "ovr": 72
+    }
+   ]
+  },
+  "IL": {
+   "coach": "Alejandro Benítez",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Haruto Saitō",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 12,
+     "name": "Kōta Suzuki",
+     "pos": "GOL",
+     "ovr": 70
+    },
+    {
+     "num": 2,
+     "name": "Ren Takahashi",
+     "pos": "LD",
+     "ovr": 72
+    },
+    {
+     "num": 4,
+     "name": "Daiki Nakamura",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 5,
+     "name": "Kaito Watanabe",
+     "pos": "ZAG",
+     "ovr": 72
+    },
+    {
+     "num": 3,
+     "name": "Yūto Kobayashi",
+     "pos": "LE",
+     "ovr": 71
+    },
+    {
+     "num": 65,
+     "name": "N. Nunes",
+     "pos": "LE",
+     "ovr": 72
+    },
+    {
+     "num": 13,
+     "name": "Shōgo Hasegawa",
+     "pos": "ZAG",
+     "ovr": 69
+    },
+    {
+     "num": 14,
+     "name": "Keisuke Andō",
+     "pos": "LD",
+     "ovr": 68
+    },
+    {
+     "num": 22,
+     "name": "Gustavo Mendeneze",
+     "pos": "MEI",
+     "ovr": 72
+    },
+    {
+     "num": 6,
+     "name": "Sōta Yamamoto",
+     "pos": "VOL",
+     "ovr": 72
+    },
+    {
+     "num": 8,
+     "name": "Ryōhei Tanaka",
+     "pos": "MC",
+     "ovr": 73
+    },
+    {
+     "num": 10,
+     "name": "Akira Fujimoto",
+     "pos": "MEI",
+     "ovr": 77
+    },
+    {
+     "num": 15,
+     "name": "Kazuki Mori",
+     "pos": "VOL",
+     "ovr": 69
+    },
+    {
+     "num": 16,
+     "name": "Masato Kitagawa",
+     "pos": "MC",
+     "ovr": 68
+    },
+    {
+     "num": 7,
+     "name": "Shun Matsumoto",
+     "pos": "PD",
+     "ovr": 74
+    },
+    {
+     "num": 9,
+     "name": "Hayato Ishikawa",
+     "pos": "CA",
+     "ovr": 74
+    },
+    {
+     "num": 11,
+     "name": "Tsubasa Aoki",
+     "pos": "PE",
+     "ovr": 73
+    },
+    {
+     "num": 99,
+     "name": "Nicolas Aubert",
+     "pos": "CA",
+     "ovr": 73
+    },
+    {
+     "num": 17,
+     "name": "Riku Okamoto",
+     "pos": "PD",
+     "ovr": 69
+    },
+    {
+     "num": 18,
+     "name": "Naoki Kuroda",
+     "pos": "ATA",
+     "ovr": 68
+    }
+   ]
+  },
+  "GL": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Tiago Ramos",
+     "pos": "GOL",
+     "ovr": 77
+    },
+    {
+     "num": 12,
+     "name": "Bruno Correia",
+     "pos": "GOL",
+     "ovr": 74
+    },
+    {
+     "num": 22,
+     "name": "Felipe Andrade",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 2,
+     "name": "André Lins",
+     "pos": "LD",
+     "ovr": 76
+    },
+    {
+     "num": 13,
+     "name": "Vitor Hugo",
+     "pos": "LD",
+     "ovr": 74
+    },
+    {
+     "num": 3,
+     "name": "Rafael Montenegro",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 4,
+     "name": "Diego Sales",
+     "pos": "ZAG",
+     "ovr": 77
+    },
+    {
+     "num": 14,
+     "name": "Caio Nogueira",
+     "pos": "ZAG",
+     "ovr": 75
+    },
+    {
+     "num": 6,
+     "name": "Gabriel Farias",
+     "pos": "LE",
+     "ovr": 76
+    },
+    {
+     "num": 16,
+     "name": "Igor Tavares",
+     "pos": "LE",
+     "ovr": 75
+    },
+    {
+     "num": 5,
+     "name": "Sérgio Prado",
+     "pos": "VOL",
+     "ovr": 77
+    },
+    {
+     "num": 8,
+     "name": "Renan Duarte",
+     "pos": "VOL",
+     "ovr": 75
+    },
+    {
+     "num": 7,
+     "name": "Thiago Barreto",
+     "pos": "MC",
+     "ovr": 78
+    },
+    {
+     "num": 18,
+     "name": "Henrique Alves",
+     "pos": "MC",
+     "ovr": 76
+    },
+    {
+     "num": 10,
+     "name": "Rafael Galvão",
+     "pos": "MEI",
+     "ovr": 82
+    },
+    {
+     "num": 11,
+     "name": "João Pedro",
+     "pos": "PD",
+     "ovr": 79
+    },
+    {
+     "num": 19,
+     "name": "Luan Ferreira",
+     "pos": "PD",
+     "ovr": 76
+    },
+    {
+     "num": 17,
+     "name": "Nicolas Prado",
+     "pos": "PE",
+     "ovr": 78
+    },
+    {
+     "num": 20,
+     "name": "Samuel Reis",
+     "pos": "PE",
+     "ovr": 75
+    },
+    {
+     "num": 9,
+     "name": "Bruno Fagundes",
+     "pos": "CA",
+     "ovr": 80
+    },
+    {
+     "num": 21,
+     "name": "Enzo Carvalho",
+     "pos": "CA",
+     "ovr": 77
+    },
+    {
+     "num": 23,
+     "name": "Arthur Mendonça",
+     "pos": "ATA",
+     "ovr": 76
+    }
+   ]
+  },
+  "AA": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Eduardo Pires",
+     "pos": "GOL",
+     "ovr": 76
+    },
+    {
+     "num": 12,
+     "name": "Marcos Vieira",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 22,
+     "name": "Paulo Sérgio",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 2,
+     "name": "Rodrigo Farias",
+     "pos": "LD",
+     "ovr": 75
+    },
+    {
+     "num": 13,
+     "name": "Felipe Cunha",
+     "pos": "LD",
+     "ovr": 73
+    },
+    {
+     "num": 3,
+     "name": "Antônio Silva",
+     "pos": "ZAG",
+     "ovr": 77
+    },
+    {
+     "num": 4,
+     "name": "Carlos Eduardo",
+     "pos": "ZAG",
+     "ovr": 76
+    },
+    {
+     "num": 14,
+     "name": "João Batista",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 6,
+     "name": "Daniel Rocha",
+     "pos": "LE",
+     "ovr": 75
+    },
+    {
+     "num": 16,
+     "name": "Leandro Santos",
+     "pos": "LE",
+     "ovr": 74
+    },
+    {
+     "num": 5,
+     "name": "Gustavo Lima",
+     "pos": "VOL",
+     "ovr": 76
+    },
+    {
+     "num": 8,
+     "name": "Rafael Teixeira",
+     "pos": "VOL",
+     "ovr": 74
+    },
+    {
+     "num": 7,
+     "name": "Thiago Cardoso",
+     "pos": "MC",
+     "ovr": 77
+    },
+    {
+     "num": 18,
+     "name": "André Souza",
+     "pos": "MC",
+     "ovr": 75
+    },
+    {
+     "num": 10,
+     "name": "Lucas Mendes",
+     "pos": "MEI",
+     "ovr": 79
+    },
+    {
+     "num": 19,
+     "name": "Vinícius Ramos",
+     "pos": "PD",
+     "ovr": 78
+    },
+    {
+     "num": 17,
+     "name": "Caio Ribeiro",
+     "pos": "PD",
+     "ovr": 75
+    },
+    {
+     "num": 11,
+     "name": "Dutas",
+     "pos": "PE",
+     "ovr": 78
+    },
+    {
+     "num": 20,
+     "name": "Pedro Lucas",
+     "pos": "PE",
+     "ovr": 74
+    },
+    {
+     "num": 9,
+     "name": "Matheus Aparecido",
+     "pos": "CA",
+     "ovr": 81
+    },
+    {
+     "num": 21,
+     "name": "Gabriel Nunes",
+     "pos": "CA",
+     "ovr": 76
+    },
+    {
+     "num": 23,
+     "name": "Igor Santana",
+     "pos": "ATA",
+     "ovr": 75
+    }
+   ]
+  },
+  "UC": {
+   "coach": "Olivier Marchand",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Antoine Moreau",
+     "pos": "GOL",
+     "ovr": 75
+    },
+    {
+     "num": 12,
+     "name": "Hugo Pelletier",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 2,
+     "name": "Luc Garnier",
+     "pos": "LD",
+     "ovr": 76
+    },
+    {
+     "num": 4,
+     "name": "Théo Dubois",
+     "pos": "ZAG",
+     "ovr": 75
+    },
+    {
+     "num": 5,
+     "name": "Maxime Laurent",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 3,
+     "name": "Julien Fournier",
+     "pos": "LE",
+     "ovr": 74
+    },
+    {
+     "num": 13,
+     "name": "Raphaël Fontaine",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 14,
+     "name": "Quentin Morel",
+     "pos": "LD",
+     "ovr": 73
+    },
+    {
+     "num": 6,
+     "name": "Clément Bernard",
+     "pos": "VOL",
+     "ovr": 76
+    },
+    {
+     "num": 8,
+     "name": "Adrien Rousseau",
+     "pos": "MC",
+     "ovr": 75
+    },
+    {
+     "num": 10,
+     "name": "Valentin Chevalier",
+     "pos": "MEI",
+     "ovr": 73
+    },
+    {
+     "num": 15,
+     "name": "Jules Barbier",
+     "pos": "VOL",
+     "ovr": 74
+    },
+    {
+     "num": 16,
+     "name": "Émile Charpentier",
+     "pos": "MEI",
+     "ovr": 74
+    },
+    {
+     "num": 7,
+     "name": "Louis Mercier",
+     "pos": "PD",
+     "ovr": 80
+    },
+    {
+     "num": 9,
+     "name": "Gabriel Delacroix",
+     "pos": "CA",
+     "ovr": 78
+    },
+    {
+     "num": 11,
+     "name": "Nicolas Beaumont",
+     "pos": "PE",
+     "ovr": 77
+    },
+    {
+     "num": 17,
+     "name": "Simon Lefèvre",
+     "pos": "PD",
+     "ovr": 76
+    },
+    {
+     "num": 18,
+     "name": "Lucas Perrot",
+     "pos": "ATA",
+     "ovr": 75
+    }
+   ]
+  },
+  "JU": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Aaron Fletcher",
+     "pos": "GOL",
+     "ovr": 79
+    },
+    {
+     "num": 12,
+     "name": "Scott Jennings",
+     "pos": "GOL",
+     "ovr": 76
+    },
+    {
+     "num": 22,
+     "name": "Peter Novak",
+     "pos": "GOL",
+     "ovr": 75
+    },
+    {
+     "num": 2,
+     "name": "Joshua Reed",
+     "pos": "LD",
+     "ovr": 77
+    },
+    {
+     "num": 13,
+     "name": "Connor Hayes",
+     "pos": "LD",
+     "ovr": 75
+    },
+    {
+     "num": 4,
+     "name": "William Foster",
+     "pos": "ZAG",
+     "ovr": 80
+    },
+    {
+     "num": 5,
+     "name": "Thomas Blake",
+     "pos": "ZAG",
+     "ovr": 79
+    },
+    {
+     "num": 14,
+     "name": "Henry Walsh",
+     "pos": "ZAG",
+     "ovr": 77
+    },
+    {
+     "num": 3,
+     "name": "Matthew Shaw",
+     "pos": "LE",
+     "ovr": 78
+    },
+    {
+     "num": 16,
+     "name": "Daniel Price",
+     "pos": "LE",
+     "ovr": 76
+    },
+    {
+     "num": 6,
+     "name": "Oliver Hayes",
+     "pos": "VOL",
+     "ovr": 79
+    },
+    {
+     "num": 8,
+     "name": "Liam Connor",
+     "pos": "VOL",
+     "ovr": 77
+    },
+    {
+     "num": 7,
+     "name": "Ethan Wright",
+     "pos": "MC",
+     "ovr": 80
+    },
+    {
+     "num": 18,
+     "name": "Jacob Miller",
+     "pos": "MC",
+     "ovr": 78
+    },
+    {
+     "num": 10,
+     "name": "Ryan Mitchell",
+     "pos": "MEI",
+     "ovr": 82
+    },
+    {
+     "num": 11,
+     "name": "Owen Clarke",
+     "pos": "PD",
+     "ovr": 81
+    },
+    {
+     "num": 19,
+     "name": "Dylan Ross",
+     "pos": "PD",
+     "ovr": 78
+    },
+    {
+     "num": 17,
+     "name": "Jayden Price",
+     "pos": "PE",
+     "ovr": 80
+    },
+    {
+     "num": 20,
+     "name": "Adam Foster",
+     "pos": "PE",
+     "ovr": 77
+    },
+    {
+     "num": 9,
+     "name": "Ethan Cole",
+     "pos": "CA",
+     "ovr": 84
+    },
+    {
+     "num": 21,
+     "name": "Mason Reed",
+     "pos": "CA",
+     "ovr": 80
+    },
+    {
+     "num": 23,
+     "name": "Caleb Hughes",
+     "pos": "ATA",
+     "ovr": 79
+    }
+   ]
+  },
+  "SB": {
+   "coach": "Virgínio Junior",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Ethan Shore",
+     "pos": "GOL",
+     "ovr": 76
+    },
+    {
+     "num": 12,
+     "name": "Lucas Moreno",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 22,
+     "name": "Noah Marlin",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 3,
+     "name": "Victor Lang",
+     "pos": "ZAG",
+     "ovr": 78
+    },
+    {
+     "num": 4,
+     "name": "Samuel Costa",
+     "pos": "ZAG",
+     "ovr": 77
+    },
+    {
+     "num": 14,
+     "name": "Oliver Stone",
+     "pos": "ZAG",
+     "ovr": 75
+    },
+    {
+     "num": 15,
+     "name": "Rafael Mendez",
+     "pos": "ZAG",
+     "ovr": 75
+    },
+    {
+     "num": 24,
+     "name": "Esteban Rojas",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 25,
+     "name": "Enzo Coral",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 2,
+     "name": "Daniel Wave",
+     "pos": "LD",
+     "ovr": 73
+    },
+    {
+     "num": 13,
+     "name": "Ryan Fletcher",
+     "pos": "LD",
+     "ovr": 75
+    },
+    {
+     "num": 6,
+     "name": "Marco Silveira",
+     "pos": "LE",
+     "ovr": 75
+    },
+    {
+     "num": 16,
+     "name": "Pedro Ocean",
+     "pos": "LE",
+     "ovr": 75
+    },
+    {
+     "num": 5,
+     "name": "Anthony Reef",
+     "pos": "VOL",
+     "ovr": 81
+    },
+    {
+     "num": 8,
+     "name": "Caio Navarro",
+     "pos": "VOL",
+     "ovr": 77
+    },
+    {
+     "num": 26,
+     "name": "Mateo Castillo",
+     "pos": "MC",
+     "ovr": 76
+    },
+    {
+     "num": 7,
+     "name": "Liam Parker",
+     "pos": "MC",
+     "ovr": 75
+    },
+    {
+     "num": 18,
+     "name": "Bruno Torres",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 10,
+     "name": "Rafael Souza",
+     "pos": "MEI",
+     "ovr": 75
+    },
+    {
+     "num": 27,
+     "name": "André Coast",
+     "pos": "MEI",
+     "ovr": 75
+    },
+    {
+     "num": 11,
+     "name": "Kauan Henrique",
+     "pos": "PD",
+     "ovr": 79
+    },
+    {
+     "num": 19,
+     "name": "Logan Skye",
+     "pos": "PD",
+     "ovr": 78
+    },
+    {
+     "num": 17,
+     "name": "Vinícius Maré",
+     "pos": "PE",
+     "ovr": 78
+    },
+    {
+     "num": 20,
+     "name": "Diego Horizon",
+     "pos": "PE",
+     "ovr": 76
+    },
+    {
+     "num": 9,
+     "name": "Caleb Storm",
+     "pos": "ATA",
+     "ovr": 76
+    },
+    {
+     "num": 21,
+     "name": "Arthur Blaze",
+     "pos": "ATA",
+     "ovr": 75
+    },
+    {
+     "num": 23,
+     "name": "Pedro Brisa",
+     "pos": "ATA",
+     "ovr": 75
+    },
+    {
+     "num": 28,
+     "name": "Matteo Ricci",
+     "pos": "ATA",
+     "ovr": 75
+    }
+   ]
+  },
+  "BA": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Jonas Keller",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 12,
+     "name": "Lukas Berger",
+     "pos": "GOL",
+     "ovr": 71
+    },
+    {
+     "num": 22,
+     "name": "Tim Schneider",
+     "pos": "GOL",
+     "ovr": 70
+    },
+    {
+     "num": 2,
+     "name": "Max Hoffmann",
+     "pos": "LD",
+     "ovr": 72
+    },
+    {
+     "num": 13,
+     "name": "Paul Richter",
+     "pos": "LD",
+     "ovr": 70
+    },
+    {
+     "num": 3,
+     "name": "Jonas Weber",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 4,
+     "name": "Stefan Koch",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 14,
+     "name": "David Neumann",
+     "pos": "ZAG",
+     "ovr": 71
+    },
+    {
+     "num": 6,
+     "name": "Moritz Lange",
+     "pos": "LE",
+     "ovr": 72
+    },
+    {
+     "num": 16,
+     "name": "Jan Petersen",
+     "pos": "LE",
+     "ovr": 70
+    },
+    {
+     "num": 5,
+     "name": "Niklas Wolf",
+     "pos": "VOL",
+     "ovr": 73
+    },
+    {
+     "num": 8,
+     "name": "Tobias Frank",
+     "pos": "VOL",
+     "ovr": 71
+    },
+    {
+     "num": 7,
+     "name": "Leon Fischer",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 18,
+     "name": "Emil Krause",
+     "pos": "MC",
+     "ovr": 72
+    },
+    {
+     "num": 10,
+     "name": "Felix Wagner",
+     "pos": "MEI",
+     "ovr": 78
+    },
+    {
+     "num": 11,
+     "name": "Julian Meyer",
+     "pos": "PD",
+     "ovr": 75
+    },
+    {
+     "num": 19,
+     "name": "Ben Zimmermann",
+     "pos": "PD",
+     "ovr": 72
+    },
+    {
+     "num": 17,
+     "name": "David Roth",
+     "pos": "PE",
+     "ovr": 74
+    },
+    {
+     "num": 20,
+     "name": "Simon Adler",
+     "pos": "PE",
+     "ovr": 71
+    },
+    {
+     "num": 9,
+     "name": "Marco Steiner",
+     "pos": "CA",
+     "ovr": 76
+    },
+    {
+     "num": 21,
+     "name": "Andreas Vogel",
+     "pos": "CA",
+     "ovr": 73
+    },
+    {
+     "num": 23,
+     "name": "Kevin Schwarz",
+     "pos": "ATA",
+     "ovr": 72
+    }
+   ]
+  },
+  "JS": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Aaron Blake",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 12,
+     "name": "Kyle Mercer",
+     "pos": "GOL",
+     "ovr": 71
+    },
+    {
+     "num": 22,
+     "name": "Ian Doyle",
+     "pos": "GOL",
+     "ovr": 70
+    },
+    {
+     "num": 2,
+     "name": "Chris Nolan",
+     "pos": "LD",
+     "ovr": 72
+    },
+    {
+     "num": 13,
+     "name": "Pat Sullivan",
+     "pos": "LD",
+     "ovr": 70
+    },
+    {
+     "num": 3,
+     "name": "Brian Walsh",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 4,
+     "name": "Eric Dalton",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 14,
+     "name": "Mark Spencer",
+     "pos": "ZAG",
+     "ovr": 71
+    },
+    {
+     "num": 6,
+     "name": "Kevin Ross",
+     "pos": "LE",
+     "ovr": 72
+    },
+    {
+     "num": 16,
+     "name": "Tony Marsh",
+     "pos": "LE",
+     "ovr": 70
+    },
+    {
+     "num": 5,
+     "name": "Steve Barker",
+     "pos": "VOL",
+     "ovr": 73
+    },
+    {
+     "num": 8,
+     "name": "Gary Stone",
+     "pos": "VOL",
+     "ovr": 71
+    },
+    {
+     "num": 7,
+     "name": "Alan Pierce",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 18,
+     "name": "Ron Hale",
+     "pos": "MC",
+     "ovr": 72
+    },
+    {
+     "num": 10,
+     "name": "Derek Lawson",
+     "pos": "MEI",
+     "ovr": 78
+    },
+    {
+     "num": 11,
+     "name": "Jason Cole",
+     "pos": "PD",
+     "ovr": 75
+    },
+    {
+     "num": 19,
+     "name": "Mike Thornton",
+     "pos": "PD",
+     "ovr": 72
+    },
+    {
+     "num": 17,
+     "name": "Carl Benson",
+     "pos": "PE",
+     "ovr": 74
+    },
+    {
+     "num": 20,
+     "name": "Neil Carver",
+     "pos": "PE",
+     "ovr": 71
+    },
+    {
+     "num": 9,
+     "name": "Victor Lang",
+     "pos": "CA",
+     "ovr": 76
+    },
+    {
+     "num": 21,
+     "name": "Oscar Finch",
+     "pos": "CA",
+     "ovr": 73
+    },
+    {
+     "num": 23,
+     "name": "Hugo Barnett",
+     "pos": "ATA",
+     "ovr": 72
+    }
+   ]
+  },
+  "CH": {
+   "coach": "Anatoly Petrov",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Maksim Volkov",
+     "pos": "GOL",
+     "ovr": 70
+    },
+    {
+     "num": 2,
+     "name": "Dmitri Sokolov",
+     "pos": "GOL",
+     "ovr": 68
+    },
+    {
+     "num": 3,
+     "name": "Grigori Antonov",
+     "pos": "GOL",
+     "ovr": 67
+    },
+    {
+     "num": 4,
+     "name": "Alexei Orlov",
+     "pos": "ZAG",
+     "ovr": 71
+    },
+    {
+     "num": 5,
+     "name": "Boris Popov",
+     "pos": "ZAG",
+     "ovr": 70
+    },
+    {
+     "num": 6,
+     "name": "Nikolai Ivanov",
+     "pos": "ZAG",
+     "ovr": 69
+    },
+    {
+     "num": 7,
+     "name": "Kirill Kuznetsov",
+     "pos": "ZAG",
+     "ovr": 69
+    },
+    {
+     "num": 8,
+     "name": "Vladimir Kozlov",
+     "pos": "LD",
+     "ovr": 68
+    },
+    {
+     "num": 9,
+     "name": "Viktor Khasanov",
+     "pos": "LE",
+     "ovr": 67
+    },
+    {
+     "num": 10,
+     "name": "Lev Lebedev",
+     "pos": "LD",
+     "ovr": 67
+    },
+    {
+     "num": 11,
+     "name": "Artem Pavlov",
+     "pos": "LE",
+     "ovr": 69
+    },
+    {
+     "num": 12,
+     "name": "Roman Semenov",
+     "pos": "VOL",
+     "ovr": 75
+    },
+    {
+     "num": 13,
+     "name": "Denis Vinogradov",
+     "pos": "VOL",
+     "ovr": 71
+    },
+    {
+     "num": 14,
+     "name": "Anton Bogdanov",
+     "pos": "MC",
+     "ovr": 70
+    },
+    {
+     "num": 15,
+     "name": "Danil Gromov",
+     "pos": "MC",
+     "ovr": 69
+    },
+    {
+     "num": 16,
+     "name": "Vadim Karpov",
+     "pos": "MC",
+     "ovr": 68
+    },
+    {
+     "num": 17,
+     "name": "Pavel Frolov",
+     "pos": "MEI",
+     "ovr": 69
+    },
+    {
+     "num": 18,
+     "name": "Yury Nikitin",
+     "pos": "MEI",
+     "ovr": 69
+    },
+    {
+     "num": 19,
+     "name": "Sergei Belov",
+     "pos": "PE",
+     "ovr": 73
+    },
+    {
+     "num": 20,
+     "name": "Stanislav Komarov",
+     "pos": "PD",
+     "ovr": 72
+    },
+    {
+     "num": 21,
+     "name": "Oleg Polyakov",
+     "pos": "PE",
+     "ovr": 71
+    },
+    {
+     "num": 22,
+     "name": "Mikhail Zhukov",
+     "pos": "PD",
+     "ovr": 70
+    },
+    {
+     "num": 23,
+     "name": "Vasili Tarasov",
+     "pos": "SA",
+     "ovr": 69
+    },
+    {
+     "num": 24,
+     "name": "Konstantin Sorokin",
+     "pos": "SA",
+     "ovr": 69
+    },
+    {
+     "num": 25,
+     "name": "Ruslan Golubev",
+     "pos": "CA",
+     "ovr": 68
+    },
+    {
+     "num": 26,
+     "name": "Timur Aliev",
+     "pos": "CA",
+     "ovr": 69
+    }
+   ]
+  },
+  "GE": {
+   "coach": "A definir",
+   "formation": "442",
+   "players": [
+    {
+     "num": 1,
+     "name": "Caio Ferreira",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 12,
+     "name": "Bruno Macedo",
+     "pos": "GOL",
+     "ovr": 70
+    },
+    {
+     "num": 22,
+     "name": "Diego Ramos",
+     "pos": "GOL",
+     "ovr": 69
+    },
+    {
+     "num": 2,
+     "name": "Rafael Pinto",
+     "pos": "LD",
+     "ovr": 71
+    },
+    {
+     "num": 13,
+     "name": "Lucas Pinheiro",
+     "pos": "LD",
+     "ovr": 69
+    },
+    {
+     "num": 4,
+     "name": "Thiago Moraes",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 5,
+     "name": "André Barros",
+     "pos": "ZAG",
+     "ovr": 72
+    },
+    {
+     "num": 14,
+     "name": "Felipe Rodrigues",
+     "pos": "ZAG",
+     "ovr": 70
+    },
+    {
+     "num": 15,
+     "name": "Igor Matos",
+     "pos": "ZAG",
+     "ovr": 69
+    },
+    {
+     "num": 3,
+     "name": "Vinícius Lopes",
+     "pos": "LE",
+     "ovr": 71
+    },
+    {
+     "num": 16,
+     "name": "João Miguel",
+     "pos": "LE",
+     "ovr": 69
+    },
+    {
+     "num": 23,
+     "name": "Pedro Augusto",
+     "pos": "LE",
+     "ovr": 68
+    },
+    {
+     "num": 7,
+     "name": "Gustavo Nunes",
+     "pos": "PD",
+     "ovr": 73
+    },
+    {
+     "num": 17,
+     "name": "Renan Silva",
+     "pos": "PD",
+     "ovr": 71
+    },
+    {
+     "num": 8,
+     "name": "Matheus Costa",
+     "pos": "MC",
+     "ovr": 73
+    },
+    {
+     "num": 6,
+     "name": "Leandro Dias",
+     "pos": "MC",
+     "ovr": 72
+    },
+    {
+     "num": 18,
+     "name": "Otávio Reis",
+     "pos": "MC",
+     "ovr": 70
+    },
+    {
+     "num": 11,
+     "name": "Rodrigo Alves",
+     "pos": "PE",
+     "ovr": 73
+    },
+    {
+     "num": 20,
+     "name": "Caio Santos",
+     "pos": "PE",
+     "ovr": 70
+    },
+    {
+     "num": 9,
+     "name": "Gabriel Monteiro",
+     "pos": "CA",
+     "ovr": 77
+    },
+    {
+     "num": 10,
+     "name": "Felipe Cardoso",
+     "pos": "SA",
+     "ovr": 75
+    },
+    {
+     "num": 19,
+     "name": "Diego Ferreira",
+     "pos": "ATA",
+     "ovr": 71
+    }
+   ]
+  },
+  "BN": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Antônio Carlos",
+     "pos": "GOL",
+     "ovr": 73
+    },
+    {
+     "num": 12,
+     "name": "Paulo Roberto",
+     "pos": "GOL",
+     "ovr": 71
+    },
+    {
+     "num": 22,
+     "name": "Marcos Paulo",
+     "pos": "GOL",
+     "ovr": 70
+    },
+    {
+     "num": 2,
+     "name": "José Silva",
+     "pos": "LD",
+     "ovr": 72
+    },
+    {
+     "num": 13,
+     "name": "Carlos Alberto",
+     "pos": "LD",
+     "ovr": 70
+    },
+    {
+     "num": 3,
+     "name": "Luiz Fernando",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 4,
+     "name": "Roberto Lima",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 14,
+     "name": "Sérgio Mendes",
+     "pos": "ZAG",
+     "ovr": 71
+    },
+    {
+     "num": 6,
+     "name": "Francisco Neto",
+     "pos": "LE",
+     "ovr": 72
+    },
+    {
+     "num": 16,
+     "name": "Ricardo Gomes",
+     "pos": "LE",
+     "ovr": 70
+    },
+    {
+     "num": 5,
+     "name": "Edson Ribeiro",
+     "pos": "VOL",
+     "ovr": 73
+    },
+    {
+     "num": 8,
+     "name": "Valdir Souza",
+     "pos": "VOL",
+     "ovr": 71
+    },
+    {
+     "num": 7,
+     "name": "Márcio Vieira",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 18,
+     "name": "Cláudio Pinto",
+     "pos": "MC",
+     "ovr": 72
+    },
+    {
+     "num": 10,
+     "name": "Rafael Duarte",
+     "pos": "MEI",
+     "ovr": 78
+    },
+    {
+     "num": 11,
+     "name": "Alex Sandro",
+     "pos": "PD",
+     "ovr": 75
+    },
+    {
+     "num": 19,
+     "name": "Wesley Alves",
+     "pos": "PD",
+     "ovr": 72
+    },
+    {
+     "num": 17,
+     "name": "Douglas Lima",
+     "pos": "PE",
+     "ovr": 74
+    },
+    {
+     "num": 20,
+     "name": "Everaldo Cruz",
+     "pos": "PE",
+     "ovr": 71
+    },
+    {
+     "num": 9,
+     "name": "Anderson Silva",
+     "pos": "CA",
+     "ovr": 76
+    },
+    {
+     "num": 21,
+     "name": "Ronaldo Pereira",
+     "pos": "CA",
+     "ovr": 73
+    },
+    {
+     "num": 23,
+     "name": "Adriano Costa",
+     "pos": "ATA",
+     "ovr": 72
+    }
+   ]
+  },
+  "LF": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Gabriel Peixoto",
+     "pos": "GOL",
+     "ovr": 69
+    },
+    {
+     "num": 12,
+     "name": "Lucas Miranda",
+     "pos": "GOL",
+     "ovr": 67
+    },
+    {
+     "num": 22,
+     "name": "Rafael Dutra",
+     "pos": "GOL",
+     "ovr": 66
+    },
+    {
+     "num": 2,
+     "name": "Thiago Costa",
+     "pos": "LD",
+     "ovr": 68
+    },
+    {
+     "num": 13,
+     "name": "Bruno Azevedo",
+     "pos": "LD",
+     "ovr": 66
+    },
+    {
+     "num": 3,
+     "name": "Felipe Nunes",
+     "pos": "ZAG",
+     "ovr": 70
+    },
+    {
+     "num": 4,
+     "name": "André Vieira",
+     "pos": "ZAG",
+     "ovr": 69
+    },
+    {
+     "num": 14,
+     "name": "Caio Mendes",
+     "pos": "ZAG",
+     "ovr": 67
+    },
+    {
+     "num": 6,
+     "name": "João Gabriel",
+     "pos": "LE",
+     "ovr": 68
+    },
+    {
+     "num": 16,
+     "name": "Pedro Ivo",
+     "pos": "LE",
+     "ovr": 66
+    },
+    {
+     "num": 5,
+     "name": "Gustavo Pires",
+     "pos": "VOL",
+     "ovr": 69
+    },
+    {
+     "num": 8,
+     "name": "Sérgio Lemos",
+     "pos": "VOL",
+     "ovr": 67
+    },
+    {
+     "num": 7,
+     "name": "Matheus Rio",
+     "pos": "MC",
+     "ovr": 70
+    },
+    {
+     "num": 18,
+     "name": "Igor Farias",
+     "pos": "MC",
+     "ovr": 68
+    },
+    {
+     "num": 10,
+     "name": "Enzo Marinho",
+     "pos": "MEI",
+     "ovr": 74
+    },
+    {
+     "num": 11,
+     "name": "Luan Barros",
+     "pos": "PD",
+     "ovr": 71
+    },
+    {
+     "num": 19,
+     "name": "Nicolas Ferreira",
+     "pos": "PD",
+     "ovr": 68
+    },
+    {
+     "num": 17,
+     "name": "Samuel Rocha",
+     "pos": "PE",
+     "ovr": 70
+    },
+    {
+     "num": 20,
+     "name": "Arthur Melo",
+     "pos": "PE",
+     "ovr": 67
+    },
+    {
+     "num": 9,
+     "name": "Bruno Marinho",
+     "pos": "CA",
+     "ovr": 72
+    },
+    {
+     "num": 21,
+     "name": "Vitor Sales",
+     "pos": "CA",
+     "ovr": 69
+    },
+    {
+     "num": 23,
+     "name": "Davi Santos",
+     "pos": "ATA",
+     "ovr": 68
+    }
+   ]
+  },
+  "NS": {
+   "coach": "A definir",
+   "formation": "442",
+   "players": [
+    {
+     "num": 1,
+     "name": "Evan Brooks",
+     "pos": "GOL",
+     "ovr": 74
+    },
+    {
+     "num": 12,
+     "name": "Caleb Turner",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 22,
+     "name": "Landon Pierce",
+     "pos": "GOL",
+     "ovr": 71
+    },
+    {
+     "num": 2,
+     "name": "Hunter Walsh",
+     "pos": "LD",
+     "ovr": 73
+    },
+    {
+     "num": 13,
+     "name": "Colin Barrett",
+     "pos": "LD",
+     "ovr": 71
+    },
+    {
+     "num": 4,
+     "name": "Blake Morrison",
+     "pos": "ZAG",
+     "ovr": 75
+    },
+    {
+     "num": 5,
+     "name": "Dylan Foster",
+     "pos": "ZAG",
+     "ovr": 74
+    },
+    {
+     "num": 14,
+     "name": "Grant Lawson",
+     "pos": "ZAG",
+     "ovr": 72
+    },
+    {
+     "num": 15,
+     "name": "Chase Elliott",
+     "pos": "ZAG",
+     "ovr": 71
+    },
+    {
+     "num": 3,
+     "name": "Austin Gray",
+     "pos": "LE",
+     "ovr": 73
+    },
+    {
+     "num": 16,
+     "name": "Jordan Hayes",
+     "pos": "LE",
+     "ovr": 71
+    },
+    {
+     "num": 23,
+     "name": "Cody Marshall",
+     "pos": "LE",
+     "ovr": 70
+    },
+    {
+     "num": 7,
+     "name": "Brandon Cole",
+     "pos": "PD",
+     "ovr": 75
+    },
+    {
+     "num": 17,
+     "name": "Devon Parker",
+     "pos": "PD",
+     "ovr": 72
+    },
+    {
+     "num": 8,
+     "name": "Justin Reed",
+     "pos": "MC",
+     "ovr": 75
+    },
+    {
+     "num": 6,
+     "name": "Kyle Morgan",
+     "pos": "MC",
+     "ovr": 74
+    },
+    {
+     "num": 18,
+     "name": "Aaron Scott",
+     "pos": "MC",
+     "ovr": 72
+    },
+    {
+     "num": 11,
+     "name": "Nathan Wright",
+     "pos": "PE",
+     "ovr": 75
+    },
+    {
+     "num": 20,
+     "name": "Sean Kelly",
+     "pos": "PE",
+     "ovr": 72
+    },
+    {
+     "num": 9,
+     "name": "Owen Parker",
+     "pos": "CA",
+     "ovr": 78
+    },
+    {
+     "num": 10,
+     "name": "Ryan Carter",
+     "pos": "SA",
+     "ovr": 79
+    },
+    {
+     "num": 19,
+     "name": "Zachary Ford",
+     "pos": "ATA",
+     "ovr": 73
+    }
+   ]
+  },
+  "HR": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Wei Zhang",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 12,
+     "name": "Marcus Lee",
+     "pos": "GOL",
+     "ovr": 70
+    },
+    {
+     "num": 22,
+     "name": "Alan Cheung",
+     "pos": "GOL",
+     "ovr": 69
+    },
+    {
+     "num": 2,
+     "name": "Tommy Lau",
+     "pos": "LD",
+     "ovr": 71
+    },
+    {
+     "num": 13,
+     "name": "Peter Ho",
+     "pos": "LD",
+     "ovr": 69
+    },
+    {
+     "num": 3,
+     "name": "Kevin Lam",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 4,
+     "name": "Brian Cheng",
+     "pos": "ZAG",
+     "ovr": 72
+    },
+    {
+     "num": 14,
+     "name": "Simon Yip",
+     "pos": "ZAG",
+     "ovr": 70
+    },
+    {
+     "num": 6,
+     "name": "Andy Tse",
+     "pos": "LE",
+     "ovr": 71
+    },
+    {
+     "num": 16,
+     "name": "Jason Kwok",
+     "pos": "LE",
+     "ovr": 69
+    },
+    {
+     "num": 5,
+     "name": "Michael Ng",
+     "pos": "VOL",
+     "ovr": 72
+    },
+    {
+     "num": 8,
+     "name": "David Leung",
+     "pos": "VOL",
+     "ovr": 70
+    },
+    {
+     "num": 7,
+     "name": "Chris Ma",
+     "pos": "MC",
+     "ovr": 73
+    },
+    {
+     "num": 18,
+     "name": "Paul Chow",
+     "pos": "MC",
+     "ovr": 71
+    },
+    {
+     "num": 10,
+     "name": "Daniel Wong",
+     "pos": "MEI",
+     "ovr": 77
+    },
+    {
+     "num": 11,
+     "name": "Steven Fung",
+     "pos": "PD",
+     "ovr": 74
+    },
+    {
+     "num": 19,
+     "name": "Eric Tang",
+     "pos": "PD",
+     "ovr": 71
+    },
+    {
+     "num": 17,
+     "name": "Kenny Liu",
+     "pos": "PE",
+     "ovr": 73
+    },
+    {
+     "num": 20,
+     "name": "Raymond So",
+     "pos": "PE",
+     "ovr": 70
+    },
+    {
+     "num": 9,
+     "name": "Tony Chan",
+     "pos": "CA",
+     "ovr": 75
+    },
+    {
+     "num": 21,
+     "name": "Victor Yuen",
+     "pos": "CA",
+     "ovr": 72
+    },
+    {
+     "num": 23,
+     "name": "Leo Mak",
+     "pos": "ATA",
+     "ovr": 71
+    }
+   ]
+  },
+  "NI": {
+   "coach": "A definir",
+   "formation": "433",
+   "players": [
+    {
+     "num": 1,
+     "name": "Harry Quinn",
+     "pos": "GOL",
+     "ovr": 69
+    },
+    {
+     "num": 12,
+     "name": "George Bell",
+     "pos": "GOL",
+     "ovr": 67
+    },
+    {
+     "num": 22,
+     "name": "Tom Riggs",
+     "pos": "GOL",
+     "ovr": 66
+    },
+    {
+     "num": 2,
+     "name": "Ben Walsh",
+     "pos": "LD",
+     "ovr": 68
+    },
+    {
+     "num": 13,
+     "name": "Sam Doyle",
+     "pos": "LD",
+     "ovr": 66
+    },
+    {
+     "num": 3,
+     "name": "Joe Barker",
+     "pos": "ZAG",
+     "ovr": 70
+    },
+    {
+     "num": 4,
+     "name": "Will Sutton",
+     "pos": "ZAG",
+     "ovr": 69
+    },
+    {
+     "num": 14,
+     "name": "Fred Marsh",
+     "pos": "ZAG",
+     "ovr": 67
+    },
+    {
+     "num": 6,
+     "name": "Charlie Day",
+     "pos": "LE",
+     "ovr": 68
+    },
+    {
+     "num": 16,
+     "name": "Alfie Croft",
+     "pos": "LE",
+     "ovr": 66
+    },
+    {
+     "num": 5,
+     "name": "Archie Lamb",
+     "pos": "VOL",
+     "ovr": 69
+    },
+    {
+     "num": 8,
+     "name": "Teddy Frost",
+     "pos": "VOL",
+     "ovr": 67
+    },
+    {
+     "num": 7,
+     "name": "Freddie Cole",
+     "pos": "MC",
+     "ovr": 70
+    },
+    {
+     "num": 18,
+     "name": "Stanley Roy",
+     "pos": "MC",
+     "ovr": 68
+    },
+    {
+     "num": 10,
+     "name": "Jack Sullivan",
+     "pos": "MEI",
+     "ovr": 74
+    },
+    {
+     "num": 11,
+     "name": "Ollie Barnes",
+     "pos": "PD",
+     "ovr": 71
+    },
+    {
+     "num": 19,
+     "name": "Reggie Hall",
+     "pos": "PD",
+     "ovr": 68
+    },
+    {
+     "num": 17,
+     "name": "Bertie Shaw",
+     "pos": "PE",
+     "ovr": 70
+    },
+    {
+     "num": 20,
+     "name": "Ernie Cole",
+     "pos": "PE",
+     "ovr": 67
+    },
+    {
+     "num": 9,
+     "name": "Albie Fox",
+     "pos": "CA",
+     "ovr": 72
+    },
+    {
+     "num": 21,
+     "name": "Gus Turner",
+     "pos": "CA",
+     "ovr": 69
+    },
+    {
+     "num": 23,
+     "name": "Monty Reed",
+     "pos": "ATA",
+     "ovr": 68
+    }
+   ]
+  },
+  "SP": {
+   "coach": "A definir",
+   "formation": "442",
+   "players": [
+    {
+     "num": 1,
+     "name": "Dan Mercer",
+     "pos": "GOL",
+     "ovr": 72
+    },
+    {
+     "num": 12,
+     "name": "Rob Field",
+     "pos": "GOL",
+     "ovr": 70
+    },
+    {
+     "num": 22,
+     "name": "Pete Sanders",
+     "pos": "GOL",
+     "ovr": 69
+    },
+    {
+     "num": 2,
+     "name": "Will Porter",
+     "pos": "LD",
+     "ovr": 71
+    },
+    {
+     "num": 13,
+     "name": "Lee Harper",
+     "pos": "LD",
+     "ovr": 69
+    },
+    {
+     "num": 4,
+     "name": "Max Irons",
+     "pos": "ZAG",
+     "ovr": 73
+    },
+    {
+     "num": 5,
+     "name": "Sam Bolton",
+     "pos": "ZAG",
+     "ovr": 72
+    },
+    {
+     "num": 14,
+     "name": "Jay Crane",
+     "pos": "ZAG",
+     "ovr": 70
+    },
+    {
+     "num": 15,
+     "name": "Kev Marsh",
+     "pos": "ZAG",
+     "ovr": 69
+    },
+    {
+     "num": 3,
+     "name": "Ash Webb",
+     "pos": "LE",
+     "ovr": 71
+    },
+    {
+     "num": 16,
+     "name": "Dean Frost",
+     "pos": "LE",
+     "ovr": 69
+    },
+    {
+     "num": 23,
+     "name": "Carl Yates",
+     "pos": "LE",
+     "ovr": 68
+    },
+    {
+     "num": 7,
+     "name": "Niall Byrne",
+     "pos": "PD",
+     "ovr": 73
+    },
+    {
+     "num": 17,
+     "name": "Ross Daly",
+     "pos": "PD",
+     "ovr": 71
+    },
+    {
+     "num": 8,
+     "name": "Gary Locke",
+     "pos": "MC",
+     "ovr": 73
+    },
+    {
+     "num": 6,
+     "name": "Steve Gunn",
+     "pos": "MC",
+     "ovr": 72
+    },
+    {
+     "num": 18,
+     "name": "Paul Trent",
+     "pos": "MC",
+     "ovr": 70
+    },
+    {
+     "num": 11,
+     "name": "Dave Wren",
+     "pos": "PE",
+     "ovr": 73
+    },
+    {
+     "num": 20,
+     "name": "Mick Doyle",
+     "pos": "PE",
+     "ovr": 70
+    },
+    {
+     "num": 9,
+     "name": "Alan Cross",
+     "pos": "CA",
+     "ovr": 77
+    },
+    {
+     "num": 10,
+     "name": "Tom Hargreaves",
+     "pos": "SA",
+     "ovr": 75
+    },
+    {
+     "num": 19,
+     "name": "John Slater",
+     "pos": "ATA",
+     "ovr": 71
+    }
+   ]
+  }
+ }
+}
